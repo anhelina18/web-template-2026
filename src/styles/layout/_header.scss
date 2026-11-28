@@ -2,7 +2,7 @@
 
 .header {
   @include container;
-  position: sticky;
+  position: static;
   top: 0;
   z-index: z("header");
   padding-top: space(4);
