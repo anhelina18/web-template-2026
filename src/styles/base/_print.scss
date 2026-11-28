@@ -1,13 +1,9 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 @media print {
-  @page {
-    margin: 1.5cm;
-  }
+  @page { margin: 1.5cm; }
 
-  html {
-    font-size: 11pt;
-  }
+  html { font-size: 11pt; }
 
   body {
     background: #fff;
@@ -42,54 +38,30 @@
   }
 
   .header,
-  .footer {
-    position: static;
-    padding: 0;
-  }
+  .footer { position: static; padding: 0; }
 
   .header__bar,
   .footer__bar,
   .recipe__panel,
-  .recipe-card {
-    background: none;
-    border: 1px solid #ccc;
-  }
+  .recipe-card { background: none; border: 1px solid #ccc; }
 
   .recipe__hero,
-  .recipe__content {
-    display: block;
-  }
+  .recipe__content { display: block; }
 
-  .recipe__media {
-    max-width: 50%;
-    margin-bottom: 1rem;
-  }
+  .recipe__media { max-width: 50%; margin-bottom: 1rem; }
 
-  .facts {
-    display: flex !important;
-  }
+  .facts { display: flex !important; }
 
-  .ingredients .check__input {
-    appearance: none;
-    width: 0.8em;
-    height: 0.8em;
-    border: 1px solid #000;
-  }
+  .ingredients .check__input { appearance: none; width: 0.8em; height: 0.8em; border: 1px solid #000; }
 
-  a[href^="http"]::after {
-    content: " (" attr(href) ")";
+  a[href^='http']::after {
+    content: ' (' attr(href) ')';
     font-size: 0.85em;
   }
 
-  h1,
-  h2,
-  h3 {
-    break-after: avoid;
-  }
+  h1, h2, h3 { break-after: avoid; }
 
   .recipe__panel,
   .recipe-card,
-  .instructions__step {
-    break-inside: avoid;
-  }
+  .instructions__step { break-inside: avoid; }
 }

@@ -1,7 +1,7 @@
-@use "sass:map";
-@use "sass:math";
-@use "variables" as *;
-@use "mixins" as *;
+@use 'sass:map';
+@use 'sass:math';
+@use 'variables' as *;
+@use 'mixins' as *;
 
 // Custom grid (bonus): container → row → col, gutters via CSS gap.
 // A column of N out of M takes N/M of (row width + gutter) minus one gutter,
@@ -31,8 +31,8 @@
 @mixin grid-col($spans) {
   min-width: 0;
   @each $bp, $span in $spans {
-    $width: col-width($span, map.get($grid, $bp, "columns"));
-    @if $bp == "sm" {
+    $width: col-width($span, map.get($grid, $bp, 'columns'));
+    @if $bp == 'sm' {
       flex: 0 0 $width;
     } @else {
       @include respond($bp) {

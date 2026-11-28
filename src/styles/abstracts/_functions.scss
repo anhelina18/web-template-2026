@@ -1,6 +1,6 @@
-@use "sass:map";
-@use "sass:math";
-@use "variables" as *;
+@use 'sass:map';
+@use 'sass:math';
+@use 'variables' as *;
 
 /// px → rem: rem(24) = 1.5rem
 @function rem($px, $base: 16) {

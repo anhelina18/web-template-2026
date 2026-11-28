@@ -1,56 +1,47 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 .recipe-card {
-  @include surface("lg");
+  @include surface('lg');
   @include hover-lift;
   position: relative;
   height: 100%;
   overflow: hidden;
 
   &__media {
-    position: relative;
-    display: block;
-    overflow: hidden;
-    background-color: c("accent-soft");
+  display: block;
+  overflow: hidden;
+  background-color: c('accent-soft');
+  flex-shrink: 0;
   }
 
   &__img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform $duration-slow $ease;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform $duration-slow $ease;
   }
 
-  &:hover &__img {
-    transform: scale(1.04);
-  }
+  &:hover &__img { transform: scale(1.04); }
 
   &__body {
     @include flex(column, stretch, flex-start, space(2));
     min-width: 0;
   }
 
-  &__head {
-    @include flex(row, flex-start, space-between, space(2));
-  }
+  &__head { @include flex(row, flex-start, space-between, space(2)); }
 
-  &__title {
-    @include text("h3");
-  }
+  &__title { @include text('h3'); }
 
   &__link {
-    color: c("text");
+    color: c('text');
     text-decoration: none;
-    &:hover {
-      color: c("accent");
-    }
+    &:hover { color: c('accent'); }
   }
 
   &__description {
-    @include text("caption");
-    color: c("text-muted");
+    @include text('caption');
+    color: c('text-muted');
     @include line-clamp(2);
   }
 
@@ -65,7 +56,7 @@
 
     .recipe-card__media {
       margin: space(2) space(2) 0;
-      border-radius: radius("md");
+      border-radius: radius('md');
       aspect-ratio: 16 / 9;
     }
 
@@ -91,15 +82,22 @@
         border-radius: 0;
       }
 
-      .recipe-card__body {
-        padding: space(4);
-      }
-      .recipe-card__description {
-        display: -webkit-box;
-      }
-      .recipe-card__cta {
-        display: inline-flex;
-      }
+      .recipe-card__body { padding: space(4); }
+      .recipe-card__description { display: -webkit-box; }
+      .recipe-card__cta { display: inline-flex; }
     }
   }
+}
+.recipe-card__media {
+  position: relative;
+  overflow: hidden;
+}
+
+.recipe-card__media > .recipe-card__img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }

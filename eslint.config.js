@@ -1,25 +1,19 @@
-// ESLint 9+ flat configuration for the Lab 2 Vite project.
+import js from '@eslint/js';
+import globals from 'globals';
+
 export default [
+  { ignores: ['dist/**', 'node_modules/**', 'api/**', 'webpack.config.js'] },
+  js.configs.recommended,
   {
-    ignores: ['node_modules/**', 'dist/**'],
-  },
-  {
-    files: ['**/*.{js,mjs,cjs}'],
+    files: ['**/*.js', '**/*.mjs'],
     languageOptions: {
       ecmaVersion: 'latest',
       sourceType: 'module',
-      globals: {
-        document: 'readonly',
-        console: 'readonly',
-        URL: 'readonly',
-      },
+      globals: { ...globals.browser },
     },
-    rules: {
-      'no-console': 'off',
-      'no-unused-vars': ['warn', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
-      'no-undef': 'error',
-      eqeqeq: ['warn', 'always'],
-      curly: ['warn', 'all'],
-    },
+  },
+  {
+    files: ['vite.config.js', 'eslint.config.js', 'scripts/**/*.mjs', 'src/views/**/*.js'],
+    languageOptions: { globals: { ...globals.node } },
   },
 ];

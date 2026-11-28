@@ -1,65 +1,45 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 // Spacing: .u-mt-4, .u-px-2, .u-gap-3 ... (steps from the Figma scale)
 $spacing-props: (
-  "m": margin,
-  "mt": margin-top,
-  "mb": margin-bottom,
-  "mx": margin-inline,
-  "my": margin-block,
-  "p": padding,
-  "px": padding-inline,
-  "py": padding-block,
-  "gap": gap,
+  'm': margin,
+  'mt': margin-top,
+  'mb': margin-bottom,
+  'mx': margin-inline,
+  'my': margin-block,
+  'p': padding,
+  'px': padding-inline,
+  'py': padding-block,
+  'gap': gap,
 );
 
 @each $key, $prop in $spacing-props {
   @each $step in $spacing-scale {
-    .u-#{$key}-#{$step} {
-      #{$prop}: space($step) !important;
-    }
+    .u-#{$key}-#{$step} { #{$prop}: space($step) !important; }
   }
 }
 
 // Visibility
-.u-hidden {
-  display: none !important;
-}
-.u-sr-only {
-  @include visually-hidden;
-}
+.u-hidden { display: none !important; }
+.u-sr-only { @include visually-hidden; }
 
 .u-hide-sm {
-  @include respond-below(md) {
-    display: none !important;
-  }
+  @include respond-below(md) { display: none !important; }
 }
 
 .u-hide-md {
-  @media (min-width: #{bp(md)}) and (max-width: #{bp(lg) - 0.02px}) {
-    display: none !important;
-  }
+  @media (min-width: #{bp(md)}) and (max-width: #{bp(lg) - 0.02px}) { display: none !important; }
 }
 
 .u-hide-lg {
-  @include respond(lg) {
-    display: none !important;
-  }
+  @include respond(lg) { display: none !important; }
 }
 
 .u-no-print {
-  @media print {
-    display: none !important;
-  }
+  @media print { display: none !important; }
 }
 
 // Text
-.u-text-center {
-  text-align: center !important;
-}
-.u-text-muted {
-  color: c("text-muted") !important;
-}
-.u-text-accent {
-  color: c("accent") !important;
-}
+.u-text-center { text-align: center !important; }
+.u-text-muted { color: c('text-muted') !important; }
+.u-text-accent { color: c('accent') !important; }

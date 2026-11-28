@@ -1,4 +1,4 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 .footer {
   @include container;
@@ -6,7 +6,7 @@
   padding-bottom: space(6);
 
   &__bar {
-    @include surface("lg");
+    @include surface('lg');
     display: grid;
     gap: space(4);
     padding: space(4);
@@ -20,39 +20,31 @@
 
   &__copy {
     margin-top: space(1);
-    color: c("text-muted");
+    color: c('text-muted');
   }
 
   &__list {
     @include flex(row, center, flex-start, space(6), wrap);
-    @include respond(md) {
-      justify-content: center;
-    }
+    @include respond(md) { justify-content: center; }
   }
 
   &__link {
-    @include text("caption");
-    color: c("text");
+    @include text('caption');
+    color: c('text');
     text-decoration: none;
 
     &:hover,
-    &--active {
-      color: c("accent");
-    }
+    &--active { color: c('accent'); }
   }
 
-  &__social {
-    @include flex(row, center, flex-start, space(4));
-  }
+  &__social { @include flex(row, center, flex-start, space(4)); }
 
   &__social-link {
     display: inline-flex;
-    color: c("text-muted");
-    transition:
-      color $duration-fast $ease,
-      transform $duration-fast $ease;
+    color: c('text-muted');
+    transition: color $duration-fast $ease, transform $duration-fast $ease;
     &:hover {
-      color: c("accent");
+      color: c('accent');
       transform: translateY(-2px);
     }
   }

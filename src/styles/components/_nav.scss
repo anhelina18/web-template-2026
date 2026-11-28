@@ -1,4 +1,4 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 .nav {
   @include respond(md) {
@@ -16,28 +16,22 @@
       margin-left: auto;
       padding-block: 0;
     }
-    @include respond(lg) {
-      margin-right: rem(184);
-    }
+    @include respond(lg) { margin-right: rem(184); }
   }
 
   &__link {
     display: block;
     padding: space(2) 0;
-    @include text("caption");
-    color: c("text");
+    @include text('caption');
+    color: c('text');
     text-decoration: none;
 
     &:hover,
-    &--active {
-      color: c("accent");
-    }
+    &--active { color: c('accent'); }
   }
 
   &__cta {
     width: 100%;
-    @include respond(md) {
-      width: auto;
-    }
+    @include respond(md) { width: auto; }
   }
 }

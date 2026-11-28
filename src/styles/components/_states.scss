@@ -1,0 +1,157 @@
+@use '../abstracts' as *;
+
+@keyframes shimmer {
+  from { background-position: 100% 0; }
+  to { background-position: -100% 0; }
+}
+
+.card-list__item--wide { grid-column: 1 / -1; }
+
+// loading skeleton of a recipe card
+.skeleton {
+  @include surface('lg');
+  overflow: hidden;
+
+  &__media,
+  &__line {
+    background-image: linear-gradient(90deg, c('accent-soft') 25%, tint('accent-soft', 35%) 50%, c('accent-soft') 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.4s linear infinite;
+  }
+
+  &__body { padding: space(3) space(4) space(4); }
+
+  &__line {
+    height: rem(12);
+    margin-top: space(3);
+    border-radius: radius('xs');
+
+    &--title {
+      width: 70%;
+      height: rem(18);
+      margin-top: 0;
+    }
+
+    &--short { width: 40%; }
+  }
+
+  &--vertical &__media {
+    margin: space(2) space(2) 0;
+    border-radius: radius('md');
+    aspect-ratio: 16 / 9;
+  }
+
+  &--horizontal {
+    display: grid;
+    grid-template-columns: rem(72) minmax(0, 1fr);
+    align-items: center;
+    padding: space(1);
+    @include respond(md) {
+      grid-template-columns: rem(160) minmax(0, 1fr);
+      padding: 0;
+    }
+  }
+
+  &--horizontal &__media {
+    height: rem(96);
+    border-radius: radius('md');
+    @include respond(md) {
+      height: rem(200);
+      border-radius: 0;
+    }
+  }
+}
+
+// empty / error state
+.state {
+  @include surface('lg');
+  display: grid;
+  justify-items: center;
+  gap: space(4);
+  padding: space(10) space(6);
+  text-align: center;
+  color: c('text-muted');
+
+  &--error {
+    box-shadow: 0 0 0 1px tint('error', 35%);
+    color: c('error');
+  }
+
+  &__text { max-width: 52ch; }
+}
+
+.recipe-page > .state { margin-bottom: space(6); }
+
+.form__error {
+  margin-top: space(1);
+  @include text('small');
+  color: c('error');
+}
+
+.generator__result {
+  display: grid;
+  gap: space(3);
+  margin-top: space(6);
+  padding-top: space(6);
+  border-top: 1px solid c('border');
+  @include animate(slide, $duration);
+  @include respond(lg) { max-width: rem(600); }
+
+  &:empty { display: none; }
+}
+
+.generator__result-title { @include text('h4'); }
+
+.generator__submit[aria-busy='true'] {
+  cursor: progress;
+  opacity: 0.75;
+}
+
+.pagination__gap {
+  @include flex(row, center, center);
+  min-width: rem(24);
+  color: c('text-muted');
+}
+
+.toast-region {
+  position: fixed;
+  right: space(4);
+  bottom: space(4);
+  z-index: z('skip');
+  display: grid;
+  gap: space(2);
+  max-width: min(#{rem(380)}, calc(100vw - #{space(8)}));
+}
+
+.toast {
+  padding: space(3) space(4);
+  border-radius: radius('md');
+  background-color: c('text');
+  box-shadow: shadow('hover');
+  @include text('label');
+  color: c('on-accent');
+  @include animate(slide, $duration);
+
+  &--success { background-color: c('success'); }
+  &--error { background-color: c('error'); }
+}
+
+.demo-banner {
+  @include container;
+  margin-top: space(3);
+  @include text('small');
+  color: c('text-muted');
+  text-align: center;
+}
+
+.is-loading {
+  opacity: 0.55;
+  pointer-events: none;
+  transition: opacity $duration $ease;
+}
+
+@media print {
+  .toast-region,
+  .demo-banner,
+  .generator__result { display: none; }
+}

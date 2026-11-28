@@ -1,38 +1,24 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
-h1 {
-  @include text("h1");
-}
-h2 {
-  @include text("h2");
-}
-h3 {
-  @include text("h3");
-}
+h1 { @include text('h1'); }
+h2 { @include text('h2'); }
+h3 { @include text('h3'); }
 
-h1,
-h2,
-h3 {
-  color: c("text");
+h1, h2, h3 {
+  color: c('text');
   text-wrap: balance;
 }
 
-p {
-  text-wrap: pretty;
-}
+p { text-wrap: pretty; }
 
 a {
-  color: c("accent");
+  color: c('accent');
   text-underline-offset: 0.2em;
   transition: color $duration-fast $ease;
-  &:hover {
-    color: c("accent-hover");
-  }
+  &:hover { color: c('accent-hover'); }
 }
 
-small {
-  @include text("small");
-}
+small { @include text('small'); }
 
 .icon {
   display: inline-block;

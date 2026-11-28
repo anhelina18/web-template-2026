@@ -1,53 +1,29 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 @keyframes appear {
-  from {
-    opacity: 0;
-    transform: scale(0.96);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: none; }
 }
 
 @keyframes fade {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 @keyframes slide {
-  from {
-    opacity: 0;
-    transform: translateY(#{space(4)});
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
+  from { opacity: 0; transform: translateY(#{space(4)}); }
+  to { opacity: 1; transform: none; }
 }
 
-.anim-appear {
-  @include animate(appear);
-}
-.anim-fade {
-  @include animate(fade);
-}
-.anim-slide {
-  @include animate(slide);
-}
+.anim-appear { @include animate(appear); }
+.anim-fade { @include animate(fade); }
+.anim-slide { @include animate(slide); }
 
 // children slide in one after another
 .anim-stagger > * {
   @include animate(slide);
   @for $i from 1 through 12 {
-    &:nth-child(#{$i}) {
-      animation-delay: $i * 60ms;
-    }
+    &:nth-child(#{$i}) { animation-delay: $i * 60ms; }
   }
 }
 

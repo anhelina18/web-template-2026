@@ -21,7 +21,7 @@
   <div class="recipe-card__body">
     <div class="recipe-card__head">
       <h<%= level %> class="recipe-card__title" id="<%= titleId %>">
-        <a class="recipe-card__link" href="./recipe.html?id=<%= r.id %>" itemprop="url"><span itemprop="name"><%= r.title %></span></a>
+        <a class="recipe-card__link" href="./recipe.html#/item/<%= r.id %>" itemprop="url"><span itemprop="name"><%= r.title %></span></a>
       </h<%= level %>>
       <button class="recipe-card__favorite favorite-button" type="button" aria-pressed="<%= saved %>" aria-label="Save to favorites" data-i18n-aria-label="card.save" aria-describedby="<%= titleId %>" data-action="toggle-favorite">
         <%- include('./icon.ejs', { name: 'heart', size: 22, filled: saved }) %>
@@ -41,7 +41,7 @@
     <p class="recipe-card__description" itemprop="description"><%= r.description %></p>
     <% } %>
     <meta itemprop="recipeCategory" content="<%= r.category %>">
-    <a class="recipe-card__cta button button--outline button--small" href="./recipe.html?id=<%= r.id %>" aria-describedby="<%= titleId %>">
+    <a class="recipe-card__cta button button--outline button--small" href="./recipe.html#/item/<%= r.id %>" aria-describedby="<%= titleId %>">
       <span data-i18n="card.view">View recipe</span>
       <%- include('./icon.ejs', { name: 'arrow-right', size: 14 }) %>
     </a>

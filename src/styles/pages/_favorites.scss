@@ -1,4 +1,4 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 .favorites {
   &__header {
@@ -6,17 +6,13 @@
     align-items: center;
     gap: space(2) space(4);
 
-    @include respond(md) {
-      grid-template-columns: auto minmax(0, 1fr) auto;
-    }
+    @include respond(md) { grid-template-columns: auto minmax(0, 1fr) auto; }
   }
 
   &__icon {
     display: none;
-    color: c("accent");
-    @include respond(md) {
-      display: inline-flex;
-    }
+    color: c('accent');
+    @include respond(md) { display: inline-flex; }
   }
 
   &__heading {
@@ -33,12 +29,12 @@
   }
 
   &__empty {
-    @include surface("lg");
+    @include surface('lg');
     display: grid;
     justify-items: center;
     gap: space(4);
     padding: space(10) space(6);
     text-align: center;
-    color: c("text-muted");
+    color: c('text-muted');
   }
 }

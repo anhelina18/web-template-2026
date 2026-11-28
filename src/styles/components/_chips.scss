@@ -1,4 +1,4 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 .chips {
   @include flex(row, center, flex-start, space(2), wrap);
@@ -6,10 +6,10 @@
   &__item {
     @include flex(row, center, flex-start, space(1));
     padding: space(1) space(2);
-    border-radius: radius("xs");
-    background-color: c("accent-soft");
-    @include text("caption");
-    color: c("accent");
+    border-radius: radius('xs');
+    background-color: c('accent-soft');
+    @include text('caption');
+    color: c('accent');
     @include animate(appear, $duration);
   }
 
@@ -17,10 +17,8 @@
     @include button-reset;
     display: inline-flex;
     padding: 2px;
-    border-radius: radius("xs");
-    color: c("accent");
-    &:hover {
-      background-color: tint("accent", 15%);
-    }
+    border-radius: radius('xs');
+    color: c('accent');
+    &:hover { background-color: tint('accent', 15%); }
   }
 }

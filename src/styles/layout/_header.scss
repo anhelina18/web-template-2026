@@ -1,17 +1,14 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 .header {
   @include container;
-  position: static;
-  top: 0;
-  z-index: z("header");
+  position: relative;  top: 0;
+  z-index: z('header');
   padding-top: space(4);
-  @include respond(lg) {
-    padding-top: space(6);
-  }
+  @include respond(lg) { padding-top: space(6); }
 
   &__bar {
-    @include surface("lg");
+    @include surface('lg');
     @include flex(row, center, space-between, space(3), wrap);
     min-height: rem(60);
     padding: space(2) space(2) space(2) space(4);
@@ -20,26 +17,20 @@
       gap: space(6);
       padding: space(3) space(4) space(3) space(6);
     }
-    @include respond(lg) {
-      min-height: rem(80);
-    }
+    @include respond(lg) { min-height: rem(80); }
   }
 
   &__toggle {
     display: none;
-    .js & {
-      display: inline-flex;
-    }
+    .js & { display: inline-flex; }
 
-    &[aria-expanded="true"] {
-      background-color: c("accent");
-      color: c("on-accent");
+    &[aria-expanded='true'] {
+      background-color: c('accent');
+      color: c('on-accent');
     }
 
     @include respond(md) {
-      .js & {
-        display: none;
-      }
+      .js & { display: none; }
     }
   }
 
@@ -48,9 +39,7 @@
     flex-basis: 100%;
     padding-bottom: space(2);
 
-    .js & {
-      display: none;
-    }
+    .js & { display: none; }
 
     &.nav--open {
       display: block;
@@ -60,9 +49,7 @@
     @include respond(md) {
       flex: 1;
       padding-bottom: 0;
-      .js & {
-        display: flex;
-      }
+      .js & { display: flex; }
     }
   }
 }

@@ -1,21 +1,17 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 .search-form {
   display: grid;
   gap: space(3);
-  @include respond(md) {
-    grid-template-columns: minmax(0, 1fr) auto;
-  }
+  @include respond(md) { grid-template-columns: minmax(0, 1fr) auto; }
 
-  &__field {
-    position: relative;
-  }
+  &__field { position: relative; }
 
   &__icon {
     position: absolute;
     top: 50%;
     left: space(4);
-    color: c("text-muted");
+    color: c('text-muted');
     transform: translateY(-50%);
     pointer-events: none;
   }
@@ -24,51 +20,35 @@
     @include field;
     min-height: rem(48);
     padding-left: space(11);
-    border-color: tint("text", 55%);
+    border-color: tint('text', 55%);
   }
 
-  &__filters {
-    display: none;
-  }
+  &__filters { display: none; }
 
   // catalog: input + Search on desktop, input + filter button on phones
   &--inline {
     grid-template-columns: minmax(0, 1fr) auto;
 
-    .search-form__button {
-      display: none;
-    }
-    .js & .search-form__filters {
-      display: inline-flex;
-      width: rem(48);
-      height: rem(48);
-    }
+    .search-form__button { display: none; }
+    .js & .search-form__filters { display: inline-flex; width: rem(48); height: rem(48); }
 
     @include respond(lg) {
       grid-template-columns: minmax(0, 1fr) rem(200);
-      .search-form__button {
-        display: inline-flex;
-      }
-      .js & .search-form__filters {
-        display: none;
-      }
+      .search-form__button { display: inline-flex; }
+      .js & .search-form__filters { display: none; }
     }
   }
 }
 
-.field {
-  @include field;
-}
+.field { @include field; }
 
-select.field {
-  @include select-arrow;
-}
+select.field { @include select-arrow; }
 
 .select-pill {
   @include field;
   @include select-arrow;
   width: auto;
   min-height: rem(40);
-  border-radius: radius("xs");
-  @include text("caption");
+  border-radius: radius('xs');
+  @include text('caption');
 }

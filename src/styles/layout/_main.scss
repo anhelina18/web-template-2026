@@ -1,4 +1,4 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 .page {
   @include flex(column);
@@ -10,9 +10,7 @@
   @include container;
   flex: 1 0 auto;
   padding-top: space(6);
-  @include respond(lg) {
-    padding-top: space(10);
-  }
+  @include respond(lg) { padding-top: space(10); }
 }
 
 .page-header {
@@ -21,40 +19,28 @@
   margin-bottom: space(6);
 
   &__text {
-    color: c("text-muted");
-    @include respond(lg) {
-      @include text("caption");
-    }
+    color: c('text-muted');
+    @include respond(lg) { @include text('caption'); }
   }
 }
 
 .section-title {
   margin-bottom: space(4);
-  @include respond(lg) {
-    margin-bottom: space(6);
-  }
+  @include respond(lg) { margin-bottom: space(6); }
 }
 
 .card-list {
   display: grid;
   gap: space(4);
-  @include respond(lg) {
-    gap: space(6);
-  }
+  @include respond(lg) { gap: space(6); }
 
-  &__item {
-    min-width: 0;
-  }
+  &__item { min-width: 0; }
 
   &--3 {
-    @include respond(md) {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
+    @include respond(md) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
 
   &--2 {
-    @include respond(lg) {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
+    @include respond(lg) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 }

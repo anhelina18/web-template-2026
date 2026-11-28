@@ -1,138 +1,54 @@
 // Design tokens from Lab 1 (Figma page "01 Tokens").
 
 $colors: (
-  "surface": #f7f5f0,
-  // page background
-  "surface-alt": #fff,
-  // cards, header, inputs
-  "text": #28282d,
-  "text-muted": #65656f,
-  "accent": #b82d60,
-  "accent-hover": #94234d,
-  "accent-soft": #f6dfe7,
-  "border": #ddd8d5,
-  "success": #287653,
-  "error": #b42318,
-  "on-accent": #fff,
+  'surface': #f7f5f0,       // page background
+  'surface-alt': #ffffff,   // cards, header, inputs
+  'text': #28282d,
+  'text-muted': #65656f,
+  'accent': #b82d60,
+  'accent-hover': #94234d,
+  'accent-soft': #f6dfe7,
+  'border': #ddd8d5,
+  'success': #287653,
+  'error': #b42318,
+  'on-accent': #ffffff,
 );
 
-$font-heading: ("Playfair Display", Georgia, serif);
-$font-body: ("Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
-$fonts: (
-  "heading": $font-heading,
-  "body": $font-body,
-);
+$font-heading: ('Playfair Display', Georgia, serif);
+$font-body: ('Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif);
+$fonts: ('heading': $font-heading, 'body': $font-body);
 
 // Text styles: base = mobile (text/m-h1 ...), *-lg = desktop (text/h1 ...). Sizes in px.
 $text-styles: (
-  "h1": (
-    "family": "heading",
-    "weight": 700,
-    "size": 30,
-    "line": 36,
-    "size-lg": 40,
-    "line-lg": 48,
-  ),
-  "h2": (
-    "family": "heading",
-    "weight": 700,
-    "size": 24,
-    "line": 32,
-    "size-lg": 28,
-    "line-lg": 36,
-  ),
-  "h3": (
-    "family": "heading",
-    "weight": 600,
-    "size": 20,
-    "line": 26,
-    "size-lg": 22,
-    "line-lg": 28,
-  ),
-  "h4": (
-    "family": "heading",
-    "weight": 600,
-    "size": 18,
-    "line": 24,
-  ),
-  "body": (
-    "family": "body",
-    "weight": 400,
-    "size": 16,
-    "line": 24,
-  ),
-  "caption": (
-    "family": "body",
-    "weight": 400,
-    "size": 14,
-    "line": 20,
-  ),
-  "label": (
-    "family": "body",
-    "weight": 500,
-    "size": 14,
-    "line": 20,
-  ),
-  "small": (
-    "family": "body",
-    "weight": 400,
-    "size": 13,
-    "line": 18,
-  ),
-  "button": (
-    "family": "body",
-    "weight": 500,
-    "size": 15,
-    "line": 20,
-  ),
+  'h1': ('family': 'heading', 'weight': 700, 'size': 30, 'line': 36, 'size-lg': 40, 'line-lg': 48),
+  'h2': ('family': 'heading', 'weight': 700, 'size': 24, 'line': 32, 'size-lg': 28, 'line-lg': 36),
+  'h3': ('family': 'heading', 'weight': 600, 'size': 20, 'line': 26, 'size-lg': 22, 'line-lg': 28),
+  'h4': ('family': 'heading', 'weight': 600, 'size': 18, 'line': 24),
+  'body': ('family': 'body', 'weight': 400, 'size': 16, 'line': 24),
+  'caption': ('family': 'body', 'weight': 400, 'size': 14, 'line': 20),
+  'label': ('family': 'body', 'weight': 500, 'size': 14, 'line': 20),
+  'small': ('family': 'body', 'weight': 400, 'size': 13, 'line': 18),
+  'button': ('family': 'body', 'weight': 500, 'size': 15, 'line': 20),
 );
 
-$breakpoints: (
-  "sm": 360px,
-  "md": 768px,
-  "lg": 1280px,
-);
+$breakpoints: ('sm': 360px, 'md': 768px, 'lg': 1280px);
 
 // 4 columns (mobile 360) → 8 (tablet) → 12 (desktop 1280+), content width 1200 like the 1440 mockup
 $grid: (
-  "sm": (
-    "columns": 4,
-    "gutter": 16px,
-    "margin": 16px,
-  ),
-  "md": (
-    "columns": 8,
-    "gutter": 24px,
-    "margin": 32px,
-  ),
-  "lg": (
-    "columns": 12,
-    "gutter": 24px,
-    "margin": 40px,
-  ),
+  'sm': ('columns': 4, 'gutter': 16px, 'margin': 16px),
+  'md': ('columns': 8, 'gutter': 24px, 'margin': 32px),
+  'lg': ('columns': 12, 'gutter': 24px, 'margin': 40px),
 );
 $container-max: 1200px;
 
 // Figma spacing 4 / 8 / 12 / 16 / 24 / 40 = space(1) / space(2) / space(3) / space(4) / space(6) / space(10)
 $spacing-scale: (0, 1, 2, 3, 4, 6, 10);
 
-$radii: (
-  "xs": 4px,
-  "sm": 6px,
-  "md": 8px,
-  "lg": 12px,
-  "pill": 999px,
-);
+$radii: ('xs': 4px, 'sm': 6px, 'md': 8px, 'lg': 12px, 'pill': 999px);
 
 $shadows: (
-  "card": (
-    0 1px 2px rgb(40 40 45 / 4%),
-    0 6px 20px rgb(40 40 45 / 5%),
-  ),
-  "hover": (
-    0 2px 6px rgb(40 40 45 / 6%),
-    0 14px 32px rgb(184 45 96 / 12%),
-  ),
+  'card': (0 1px 2px rgb(40 40 45 / 4%), 0 6px 20px rgb(40 40 45 / 5%)),
+  'hover': (0 2px 6px rgb(40 40 45 / 6%), 0 14px 32px rgb(184 45 96 / 12%)),
 );
 
 $ease: cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -140,10 +56,6 @@ $duration-fast: 150ms;
 $duration: 250ms;
 $duration-slow: 450ms;
 
-$z-layers: (
-  "base": 1,
-  "header": 100,
-  "skip": 1000,
-);
+$z-layers: ('base': 1, 'header': 100, 'skip': 1000);
 
 $icon-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2365656f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");

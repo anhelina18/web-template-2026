@@ -530,55 +530,1857 @@
   "t10_recipes": [
     {
       "id": 1,
-      "title": "Pasta Primavera",
+      "title": "Strawberry Pancakes",
+      "image": "strawberry-pancakes",
+      "alt": "Stack of pancakes topped with strawberries and maple syrup",
+      "category": "Breakfast",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Fluffy pancakes with fresh strawberries.",
+      "summary": "Fluffy pancakes with fresh strawberries and maple syrup.",
+      "difficulty": "Easy",
+      "time": 30,
+      "prepTime": 10,
+      "cookTime": 20,
+      "servings": 2,
+      "popularity": 214,
+      "favorite": true,
+      "savedAt": "2026-11-28T00:34:41.314Z",
+      "similar": [
+        3,
+        6
+      ],
+      "ingredients": [
+        {
+          "qty": 150,
+          "unit": "g",
+          "name": "all-purpose flour"
+        },
+        {
+          "qty": 200,
+          "unit": "ml",
+          "name": "milk"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "name": "egg"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "name": "sugar"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "name": "baking powder"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "name": "strawberries"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "name": "Butter for cooking"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "name": "Maple syrup to serve"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Mix the dry ingredients",
+          "text": "Combine flour, sugar and baking powder in a bowl."
+        },
+        {
+          "title": "Make the batter",
+          "text": "Whisk the milk and egg, then stir into the dry ingredients until just combined."
+        },
+        {
+          "title": "Cook the pancakes",
+          "text": "Heat a lightly buttered pan. Cook small portions of batter until bubbles appear, then flip and cook until golden."
+        },
+        {
+          "title": "Serve and enjoy",
+          "text": "Top with sliced strawberries and drizzle with maple syrup."
+        }
+      ],
+      "tip": "Let the batter rest for 5 minutes for extra fluffy pancakes."
+    },
+    {
+      "id": 2,
+      "title": "Creamy Tomato Pasta",
+      "image": "creamy-tomato-pasta",
+      "alt": "Penne in a creamy tomato sauce with grated parmesan",
+      "category": "Dinner",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Creamy pasta with a rich tomato sauce.",
+      "summary": "Penne in a silky tomato and cream sauce with garlic and parmesan.",
+      "difficulty": "Easy",
       "time": 25,
-      "calories": 520,
-      "tagIds": [
-        1
+      "prepTime": 10,
+      "cookTime": 15,
+      "servings": 2,
+      "popularity": 188,
+      "favorite": true,
+      "savedAt": "2026-11-16T19:30:00.000Z",
+      "similar": [
+        4,
+        5
       ],
-      "date": "2025-08-10"
-    },
-    {
-      "id": 2,
-      "title": "Chicken Salad",
-      "time": 15,
-      "calories": 320,
-      "tagIds": [
-        2
+      "ingredients": [
+        {
+          "qty": 200,
+          "unit": "g",
+          "name": "penne pasta"
+        },
+        {
+          "qty": 400,
+          "unit": "g",
+          "name": "canned tomatoes"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "name": "heavy cream"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "name": "garlic cloves"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "name": "parmesan cheese"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "name": "olive oil"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "name": "Fresh basil to serve"
+        }
       ],
-      "date": "2025-08-11"
-    }
-  ],
-  "t10_ingredients": [
-    {
-      "id": 1,
-      "name": "Pasta"
-    },
-    {
-      "id": 2,
-      "name": "Chicken"
+      "steps": [
+        {
+          "title": "Cook the pasta",
+          "text": "Boil the penne in salted water until al dente, then drain."
+        },
+        {
+          "title": "Make the sauce",
+          "text": "Fry the garlic in olive oil, add the tomatoes and simmer for 8 minutes."
+        },
+        {
+          "title": "Add the cream",
+          "text": "Stir in the cream and parmesan until the sauce is smooth."
+        },
+        {
+          "title": "Toss and serve",
+          "text": "Mix the pasta with the sauce and top with fresh basil."
+        }
+      ],
+      "tip": "Save a cup of pasta water to loosen the sauce if it gets too thick."
     },
     {
       "id": 3,
-      "name": "Tomato"
-    }
-  ],
-  "t10_tags": [
-    {
-      "id": 1,
-      "name": "vegetarian"
+      "title": "Avocado Toast",
+      "image": "avocado-toast",
+      "alt": "Toast with smashed avocado, radish and microgreens",
+      "category": "Breakfast",
+      "diets": [
+        "vegetarian",
+        "vegan"
+      ],
+      "description": "Crunchy toast with creamy avocado.",
+      "summary": "Crunchy sourdough with smashed avocado, radish and a squeeze of lime.",
+      "difficulty": "Easy",
+      "time": 10,
+      "prepTime": 5,
+      "cookTime": 5,
+      "servings": 1,
+      "popularity": 165,
+      "favorite": true,
+      "savedAt": "2026-11-14T08:15:00.000Z",
+      "similar": [
+        1,
+        6
+      ],
+      "ingredients": [
+        {
+          "qty": 2,
+          "unit": "",
+          "name": "slices sourdough bread"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "name": "ripe avocado"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "name": "radishes"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "name": "lime"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "name": "Salt and chili flakes to taste"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Toast the bread",
+          "text": "Toast the sourdough until golden and crisp."
+        },
+        {
+          "title": "Smash the avocado",
+          "text": "Mash the avocado with lime juice and a pinch of salt."
+        },
+        {
+          "title": "Assemble",
+          "text": "Spread the avocado on the toast and top with sliced radish and chili flakes."
+        }
+      ],
+      "tip": "Rub the warm toast with a cut garlic clove for extra flavor."
     },
     {
-      "id": 2,
-      "name": "keto"
+      "id": 4,
+      "title": "Chicken & Rice Bowl",
+      "image": "chicken-rice-bowl",
+      "alt": "Bowl of sliced chicken with rice and fresh vegetables",
+      "category": "Lunch",
+      "diets": [
+        "gluten-free"
+      ],
+      "description": "Tender chicken with rice and vegetables.",
+      "summary": "Juicy grilled chicken over fluffy rice with crisp vegetables.",
+      "difficulty": "Medium",
+      "time": 35,
+      "prepTime": 10,
+      "cookTime": 25,
+      "servings": 2,
+      "popularity": 142,
+      "favorite": false,
+      "savedAt": null,
+      "similar": [
+        2,
+        5
+      ],
+      "ingredients": [
+        {
+          "qty": 300,
+          "unit": "g",
+          "name": "chicken breast"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "name": "jasmine rice"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "name": "cucumber"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "name": "carrot"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "name": "avocado"
+        },
+        {
+          "qty": 2,
+          "unit": "tbsp",
+          "name": "tamari sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "name": "sesame seeds"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Cook the rice",
+          "text": "Rinse the rice and cook it according to the package."
+        },
+        {
+          "title": "Grill the chicken",
+          "text": "Brush the chicken with tamari and grill for 6 minutes per side."
+        },
+        {
+          "title": "Prepare the vegetables",
+          "text": "Slice the cucumber, carrot and avocado."
+        },
+        {
+          "title": "Assemble the bowl",
+          "text": "Top the rice with sliced chicken and vegetables, sprinkle with sesame seeds."
+        }
+      ],
+      "tip": "Let the chicken rest for 5 minutes before slicing so it stays juicy."
+    },
+    {
+      "id": 5,
+      "title": "Roasted Vegetable Salad",
+      "image": "roasted-vegetable-salad",
+      "alt": "Salad with roasted vegetables, greens and seeds",
+      "category": "Lunch",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "gluten-free"
+      ],
+      "description": "Roasted vegetables with a light dressing.",
+      "summary": "Warm roasted vegetables with greens, seeds and a lemon dressing.",
+      "difficulty": "Easy",
+      "time": 20,
+      "prepTime": 5,
+      "cookTime": 15,
+      "servings": 2,
+      "popularity": 121,
+      "favorite": false,
+      "savedAt": null,
+      "similar": [
+        4,
+        3
+      ],
+      "ingredients": [
+        {
+          "qty": 1,
+          "unit": "",
+          "name": "sweet potato"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "name": "red bell pepper"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "name": "zucchini"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "mixed greens"
+        },
+        {
+          "qty": 2,
+          "unit": "tbsp",
+          "name": "olive oil"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "name": "lemon"
+        },
+        {
+          "qty": 2,
+          "unit": "tbsp",
+          "name": "pumpkin seeds"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Roast the vegetables",
+          "text": "Cube the vegetables, toss with oil and roast at 220 °C for 15 minutes."
+        },
+        {
+          "title": "Make the dressing",
+          "text": "Whisk lemon juice with olive oil, salt and pepper."
+        },
+        {
+          "title": "Toss the salad",
+          "text": "Mix the warm vegetables with greens, dressing and pumpkin seeds."
+        }
+      ],
+      "tip": "Cut the vegetables the same size so they roast evenly."
+    },
+    {
+      "id": 6,
+      "title": "Berry Yogurt Parfait",
+      "image": "berry-yogurt-parfait",
+      "alt": "Glass of yogurt layered with berries and granola",
+      "category": "Desserts",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Creamy yogurt with berries and granola.",
+      "summary": "Layers of creamy yogurt, fresh berries and crunchy granola.",
+      "difficulty": "Medium",
+      "time": 10,
+      "prepTime": 10,
+      "cookTime": 0,
+      "servings": 2,
+      "popularity": 97,
+      "favorite": true,
+      "savedAt": "2026-11-12T16:40:00.000Z",
+      "similar": [
+        1,
+        3
+      ],
+      "ingredients": [
+        {
+          "qty": 300,
+          "unit": "g",
+          "name": "greek yogurt"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "name": "mixed berries"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "name": "granola"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "name": "honey"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Layer the yogurt",
+          "text": "Spoon a layer of yogurt into two glasses."
+        },
+        {
+          "title": "Add berries and granola",
+          "text": "Add a layer of berries and a spoon of granola."
+        },
+        {
+          "title": "Repeat and finish",
+          "text": "Repeat the layers and drizzle with honey."
+        }
+      ],
+      "tip": "Add the granola right before serving so it stays crunchy."
+    },
+    {
+      "title": "Meat & Pasta & Onion Pasta",
+      "description": "A homemade recipe prepared with Meat, Pasta, Onion.",
+      "time": 25,
+      "difficulty": "Easy",
+      "servings": 2,
+      "popularity": 0,
+      "likes": 0,
+      "generated": true,
+      "diets": [],
+      "ingredients": [
+        {
+          "name": "Meat",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Pasta",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Onion",
+          "qty": 100,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Step 1",
+          "text": "Prepare and measure all the ingredients."
+        },
+        {
+          "title": "Step 2",
+          "text": "Wash fresh produce and chop as needed."
+        },
+        {
+          "title": "Step 3",
+          "text": "Cook the pasta according to the package instructions and combine with the remaining ingredients."
+        },
+        {
+          "title": "Step 4",
+          "text": "Check that all ingredients are safe to eat and fully cooked where required."
+        },
+        {
+          "title": "Step 5",
+          "text": "Serve and enjoy!"
+        }
+      ],
+      "createdAt": "2026-11-28T00:46:41.678Z",
+      "requestedDiet": null,
+      "summary": "A homemade recipe prepared with Meat, Pasta, Onion.",
+      "category": "Generated",
+      "image": "category-breakfast",
+      "alt": "Illustrative food photograph",
+      "prepTime": 5,
+      "cookTime": 20,
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "tip": "Season to taste and serve fresh.",
+      "id": 7
+    },
+    {
+      "title": "Meat & Pasta Pasta",
+      "description": "A homemade recipe prepared with Meat, Pasta.",
+      "time": 25,
+      "difficulty": "Easy",
+      "servings": 2,
+      "popularity": 0,
+      "likes": 0,
+      "generated": true,
+      "diets": [],
+      "ingredients": [
+        {
+          "name": "Meat",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Pasta",
+          "qty": 100,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Step 1",
+          "text": "Prepare and measure all the ingredients."
+        },
+        {
+          "title": "Step 2",
+          "text": "Wash fresh produce and chop as needed."
+        },
+        {
+          "title": "Step 3",
+          "text": "Cook the pasta according to the package instructions and combine with the remaining ingredients."
+        },
+        {
+          "title": "Step 4",
+          "text": "Check that all ingredients are safe to eat and fully cooked where required."
+        },
+        {
+          "title": "Step 5",
+          "text": "Serve and enjoy!"
+        }
+      ],
+      "createdAt": "2026-11-28T00:50:24.560Z",
+      "requestedDiet": null,
+      "summary": "A homemade recipe prepared with Meat, Pasta.",
+      "category": "Generated",
+      "image": "creamy-tomato-pasta",
+      "alt": "Illustrative food photograph",
+      "prepTime": 5,
+      "cookTime": 20,
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "tip": "Season to taste and serve fresh.",
+      "id": 8
+    },
+    {
+      "title": "Cacao & Bread Mixed Bowl",
+      "description": "A homemade recipe prepared with Cacao, Bread.",
+      "time": 20,
+      "difficulty": "Easy",
+      "servings": 2,
+      "popularity": 0,
+      "likes": 0,
+      "generated": true,
+      "diets": [],
+      "ingredients": [
+        {
+          "name": "Cacao",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Bread",
+          "qty": 100,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Step 1",
+          "text": "Prepare and measure all the ingredients."
+        },
+        {
+          "title": "Step 2",
+          "text": "Wash fresh produce and chop as needed."
+        },
+        {
+          "title": "Step 3",
+          "text": "Combine the prepared ingredients and season to taste."
+        },
+        {
+          "title": "Step 4",
+          "text": "Check that all ingredients are safe to eat and fully cooked where required."
+        },
+        {
+          "title": "Step 5",
+          "text": "Serve and enjoy!"
+        }
+      ],
+      "createdAt": "2026-11-28T00:50:46.503Z",
+      "requestedDiet": null,
+      "summary": "A homemade recipe prepared with Cacao, Bread.",
+      "category": "Generated",
+      "image": "avocado-toast",
+      "alt": "Illustrative food photograph",
+      "prepTime": 5,
+      "cookTime": 15,
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "tip": "Season to taste and serve fresh.",
+      "id": 9
+    },
+    {
+      "title": "Chicken & Rise Skillet",
+      "description": "A homemade recipe prepared with Chicken, Rise.",
+      "time": 30,
+      "difficulty": "Easy",
+      "servings": 2,
+      "popularity": 0,
+      "likes": 0,
+      "generated": true,
+      "diets": [],
+      "ingredients": [
+        {
+          "name": "Chicken",
+          "qty": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Rise",
+          "qty": 100,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Step 1",
+          "text": "Prepare and measure all the ingredients."
+        },
+        {
+          "title": "Step 2",
+          "text": "Wash fresh produce and chop as needed."
+        },
+        {
+          "title": "Step 3",
+          "text": "Cook the meat thoroughly, then add the remaining ingredients."
+        },
+        {
+          "title": "Step 4",
+          "text": "Check that all ingredients are safe to eat and fully cooked where required."
+        },
+        {
+          "title": "Step 5",
+          "text": "Serve and enjoy!"
+        }
+      ],
+      "createdAt": "2026-11-28T00:51:12.854Z",
+      "requestedDiet": null,
+      "summary": "A homemade recipe prepared with Chicken, Rise.",
+      "category": "Generated",
+      "image": "chicken-rice-bowl",
+      "alt": "Illustrative food photograph",
+      "prepTime": 5,
+      "cookTime": 25,
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "tip": "Season to taste and serve fresh.",
+      "id": 10
+    },
+    {
+      "title": "Strawberry & Banana Fruit Bowl",
+      "description": "A homemade recipe prepared with Strawberry, Banana.",
+      "time": 10,
+      "difficulty": "Easy",
+      "servings": 2,
+      "popularity": 0,
+      "likes": 0,
+      "generated": true,
+      "diets": [],
+      "ingredients": [
+        {
+          "name": "Strawberry",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Banana",
+          "qty": 100,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Step 1",
+          "text": "Prepare and measure all the ingredients."
+        },
+        {
+          "title": "Step 2",
+          "text": "Wash fresh produce and chop as needed."
+        },
+        {
+          "title": "Step 3",
+          "text": "Wash and slice the fruit, then gently combine the ingredients."
+        },
+        {
+          "title": "Step 4",
+          "text": "Check that all ingredients are safe to eat and fully cooked where required."
+        },
+        {
+          "title": "Step 5",
+          "text": "Serve and enjoy!"
+        }
+      ],
+      "createdAt": "2026-11-28T00:51:45.076Z",
+      "requestedDiet": null,
+      "summary": "A homemade recipe prepared with Strawberry, Banana.",
+      "category": "Generated",
+      "image": "strawberry-banana-bowl",
+      "alt": "Strawberry & Banana Fruit Bowl",
+      "prepTime": 5,
+      "cookTime": 5,
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "tip": "Season to taste and serve fresh.",
+      "id": 11
+    },
+    {
+      "id": 12,
+      "title": "Banana Pancakes",
+      "image": "strawberry-pancakes",
+      "alt": "Illustrative food photograph for Banana Pancakes",
+      "category": "Breakfast",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Banana Pancakes with fresh ingredients.",
+      "summary": "A homemade dish with Banana, Flour, Milk, Egg.",
+      "difficulty": "Easy",
+      "time": 20,
+      "prepTime": 10,
+      "cookTime": 10,
+      "servings": 2,
+      "popularity": 56,
+      "publishedAt": "2026-11-13T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Banana"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Flour"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Milk"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Egg"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 13,
+      "title": "Blueberry Pancakes",
+      "image": "blueberry-pancakes",
+      "alt": "Blueberry Pancakes",
+      "category": "Breakfast",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Blueberry Pancakes with fresh ingredients.",
+      "summary": "A homemade dish with Blueberries, Flour, Milk, Egg.",
+      "difficulty": "Easy",
+      "time": 25,
+      "prepTime": 10,
+      "cookTime": 15,
+      "servings": 2,
+      "popularity": 59,
+      "publishedAt": "2026-11-14T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Blueberries"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Flour"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Milk"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Egg"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 14,
+      "title": "Avocado Egg Toast",
+      "image": "avocado-egg-toast",
+      "alt": "Avocado Egg Toast",
+      "category": "Breakfast",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Avocado Egg Toast with fresh ingredients.",
+      "summary": "A homemade dish with Avocado, Egg, Bread.",
+      "difficulty": "Easy",
+      "time": 15,
+      "prepTime": 10,
+      "cookTime": 5,
+      "servings": 2,
+      "popularity": 62,
+      "publishedAt": "2026-11-15T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Avocado"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Egg"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Bread"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 15,
+      "title": "Tomato Toast",
+      "image": "avocado-toast",
+      "alt": "Illustrative food photograph for Tomato Toast",
+      "category": "Breakfast",
+      "diets": [
+        "vegetarian",
+        "vegan"
+      ],
+      "description": "Tomato Toast with fresh ingredients.",
+      "summary": "A homemade dish with Tomato, Bread, Olive oil.",
+      "difficulty": "Easy",
+      "time": 10,
+      "prepTime": 10,
+      "cookTime": 0,
+      "servings": 2,
+      "popularity": 65,
+      "publishedAt": "2026-11-16T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Tomato"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Bread"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Olive oil"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 16,
+      "title": "Greek Yogurt Bowl",
+      "image": "berry-yogurt-parfait",
+      "alt": "Illustrative food photograph for Greek Yogurt Bowl",
+      "category": "Breakfast",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Greek Yogurt Bowl with fresh ingredients.",
+      "summary": "A homemade dish with Yogurt, Honey, Berries.",
+      "difficulty": "Easy",
+      "time": 10,
+      "prepTime": 10,
+      "cookTime": 0,
+      "servings": 2,
+      "popularity": 68,
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Yogurt"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Honey"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Berries"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 17,
+      "title": "Banana Yogurt Parfait",
+      "image": "berry-yogurt-parfait",
+      "alt": "Illustrative food photograph for Banana Yogurt Parfait",
+      "category": "Desserts",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Banana Yogurt Parfait with fresh ingredients.",
+      "summary": "A homemade dish with Banana, Yogurt, Granola.",
+      "difficulty": "Easy",
+      "time": 10,
+      "prepTime": 10,
+      "cookTime": 0,
+      "servings": 2,
+      "popularity": 71,
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Banana"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Yogurt"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Granola"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 18,
+      "title": "Strawberry Yogurt Bowl",
+      "image": "berry-yogurt-parfait",
+      "alt": "Illustrative food photograph for Strawberry Yogurt Bowl",
+      "category": "Desserts",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Strawberry Yogurt Bowl with fresh ingredients.",
+      "summary": "A homemade dish with Strawberries, Yogurt, Honey.",
+      "difficulty": "Easy",
+      "time": 10,
+      "prepTime": 10,
+      "cookTime": 0,
+      "servings": 2,
+      "popularity": 74,
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Strawberries"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Yogurt"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Honey"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 19,
+      "title": "Tomato Basil Pasta",
+      "image": "creamy-tomato-pasta",
+      "alt": "Illustrative food photograph for Tomato Basil Pasta",
+      "category": "Dinner",
+      "diets": [
+        "vegetarian",
+        "vegan"
+      ],
+      "description": "Tomato Basil Pasta with fresh ingredients.",
+      "summary": "A homemade dish with Pasta, Tomato, Basil.",
+      "difficulty": "Easy",
+      "time": 25,
+      "prepTime": 10,
+      "cookTime": 15,
+      "servings": 2,
+      "popularity": 77,
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Pasta"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Tomato"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Basil"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 20,
+      "title": "Creamy Mushroom Pasta",
+      "image": "creamy-mushroom-pasta",
+      "alt": "Creamy Mushroom Pasta",
+      "category": "Dinner",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Creamy Mushroom Pasta with fresh ingredients.",
+      "summary": "A homemade dish with Pasta, Mushrooms, Cream.",
+      "difficulty": "Easy",
+      "time": 30,
+      "prepTime": 10,
+      "cookTime": 20,
+      "servings": 2,
+      "popularity": 80,
+      "publishedAt": "2026-11-21T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Pasta"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Mushrooms"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Cream"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 21,
+      "title": "Cheese Pasta",
+      "image": "creamy-tomato-pasta",
+      "alt": "Illustrative food photograph for Cheese Pasta",
+      "category": "Dinner",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Cheese Pasta with fresh ingredients.",
+      "summary": "A homemade dish with Pasta, Cheese, Milk.",
+      "difficulty": "Easy",
+      "time": 25,
+      "prepTime": 10,
+      "cookTime": 15,
+      "servings": 2,
+      "popularity": 83,
+      "publishedAt": "2026-11-22T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Pasta"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Cheese"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Milk"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 22,
+      "title": "Garlic Pasta",
+      "image": "creamy-tomato-pasta",
+      "alt": "Illustrative food photograph for Garlic Pasta",
+      "category": "Dinner",
+      "diets": [
+        "vegetarian",
+        "vegan"
+      ],
+      "description": "Garlic Pasta with fresh ingredients.",
+      "summary": "A homemade dish with Pasta, Garlic, Olive oil.",
+      "difficulty": "Easy",
+      "time": 20,
+      "prepTime": 10,
+      "cookTime": 10,
+      "servings": 2,
+      "popularity": 86,
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Pasta"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Garlic"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Olive oil"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 23,
+      "title": "Chicken Vegetable Bowl",
+      "image": "chicken-rice-bowl",
+      "alt": "Illustrative food photograph for Chicken Vegetable Bowl",
+      "category": "Lunch",
+      "diets": [],
+      "description": "Chicken Vegetable Bowl with fresh ingredients.",
+      "summary": "A homemade dish with Chicken, Carrot, Rice.",
+      "difficulty": "Medium",
+      "time": 35,
+      "prepTime": 10,
+      "cookTime": 25,
+      "servings": 2,
+      "popularity": 89,
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Chicken"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Carrot"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Rice"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Cook chicken to an internal temperature of 74°C. Cook rice according to package instructions and prepare the vegetables."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 24,
+      "title": "Lemon Chicken Rice",
+      "image": "lemon-chicken-rice",
+      "alt": "Lemon Chicken Rice",
+      "category": "Dinner",
+      "diets": [],
+      "description": "Lemon Chicken Rice with fresh ingredients.",
+      "summary": "A homemade dish with Chicken, Lemon, Rice.",
+      "difficulty": "Medium",
+      "time": 40,
+      "prepTime": 10,
+      "cookTime": 30,
+      "servings": 2,
+      "popularity": 92,
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Chicken"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Lemon"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Rice"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Cook chicken to an internal temperature of 74°C. Cook rice according to package instructions and prepare the vegetables."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 25,
+      "title": "Vegetable Rice Bowl",
+      "image": "chicken-rice-bowl",
+      "alt": "Illustrative food photograph for Vegetable Rice Bowl",
+      "category": "Lunch",
+      "diets": [
+        "vegetarian",
+        "vegan"
+      ],
+      "description": "Vegetable Rice Bowl with fresh ingredients.",
+      "summary": "A homemade dish with Rice, Carrot, Peas.",
+      "difficulty": "Easy",
+      "time": 25,
+      "prepTime": 10,
+      "cookTime": 15,
+      "servings": 2,
+      "popularity": 95,
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Rice"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Carrot"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Peas"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 26,
+      "title": "Greek Salad",
+      "image": "greek-salad",
+      "alt": "Greek Salad",
+      "category": "Lunch",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Greek Salad with fresh ingredients.",
+      "summary": "A homemade dish with Tomato, Cucumber, Feta.",
+      "difficulty": "Easy",
+      "time": 15,
+      "prepTime": 10,
+      "cookTime": 5,
+      "servings": 2,
+      "popularity": 98,
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Tomato"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Cucumber"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Feta"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 27,
+      "title": "Avocado Salad",
+      "image": "roasted-vegetable-salad",
+      "alt": "Illustrative food photograph for Avocado Salad",
+      "category": "Lunch",
+      "diets": [
+        "vegetarian",
+        "vegan"
+      ],
+      "description": "Avocado Salad with fresh ingredients.",
+      "summary": "A homemade dish with Avocado, Tomato, Lettuce.",
+      "difficulty": "Easy",
+      "time": 15,
+      "prepTime": 10,
+      "cookTime": 5,
+      "servings": 2,
+      "popularity": 101,
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Avocado"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Tomato"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Lettuce"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 28,
+      "title": "Cucumber Tomato Salad",
+      "image": "roasted-vegetable-salad",
+      "alt": "Illustrative food photograph for Cucumber Tomato Salad",
+      "category": "Lunch",
+      "diets": [
+        "vegetarian",
+        "vegan"
+      ],
+      "description": "Cucumber Tomato Salad with fresh ingredients.",
+      "summary": "A homemade dish with Cucumber, Tomato, Olive oil.",
+      "difficulty": "Easy",
+      "time": 10,
+      "prepTime": 10,
+      "cookTime": 0,
+      "servings": 2,
+      "popularity": 104,
+      "publishedAt": "2026-11-01T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Cucumber"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Tomato"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Olive oil"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 29,
+      "title": "Roasted Carrot Salad",
+      "image": "roasted-vegetable-salad",
+      "alt": "Illustrative food photograph for Roasted Carrot Salad",
+      "category": "Lunch",
+      "diets": [
+        "vegetarian",
+        "vegan"
+      ],
+      "description": "Roasted Carrot Salad with fresh ingredients.",
+      "summary": "A homemade dish with Carrot, Onion, Olive oil.",
+      "difficulty": "Easy",
+      "time": 30,
+      "prepTime": 10,
+      "cookTime": 20,
+      "servings": 2,
+      "popularity": 107,
+      "publishedAt": "2026-11-02T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Carrot"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Onion"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Olive oil"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
+    },
+    {
+      "id": 30,
+      "title": "Berry Dessert Bowl",
+      "image": "berry-yogurt-parfait",
+      "alt": "Illustrative food photograph for Berry Dessert Bowl",
+      "category": "Desserts",
+      "diets": [
+        "vegetarian"
+      ],
+      "description": "Berry Dessert Bowl with fresh ingredients.",
+      "summary": "A homemade dish with Berries, Yogurt, Honey.",
+      "difficulty": "Easy",
+      "time": 10,
+      "prepTime": 10,
+      "cookTime": 0,
+      "servings": 2,
+      "popularity": 110,
+      "publishedAt": "2026-11-03T00:00:00.000Z",
+      "favorite": false,
+      "savedAt": null,
+      "similar": [],
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Berries"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Yogurt"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "name": "Honey"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepare ingredients",
+          "text": "Measure and prepare all ingredients."
+        },
+        {
+          "title": "Prepare the dish",
+          "text": "Prepare ingredients using the appropriate cooking method for the dish. Cook any raw ingredients that require cooking."
+        },
+        {
+          "title": "Serve",
+          "text": "Combine the prepared ingredients and serve."
+        }
+      ],
+      "tip": "Season to taste."
     }
   ],
-  "t10_favorites": [
+  "t10_generations": [
     {
-      "id": 1,
-      "recipeId": 2,
-      "userId": 1,
-      "date": "2025-08-12"
+      "ingredients": [
+        "Tomatoes",
+        "Meat"
+      ],
+      "diet": "vegan",
+      "maxTime": 60,
+      "recipeId": 3,
+      "createdAt": "2026-11-28T00:39:15.110Z",
+      "id": 1
+    },
+    {
+      "ingredients": [
+        "Meat",
+        "Pasta",
+        "Onion"
+      ],
+      "diet": null,
+      "maxTime": 30,
+      "recipeId": 7,
+      "createdAt": "2026-11-28T00:46:41.700Z",
+      "id": 2
+    },
+    {
+      "ingredients": [
+        "Meat",
+        "Pasta"
+      ],
+      "diet": null,
+      "maxTime": 30,
+      "recipeId": 8,
+      "createdAt": "2026-11-28T00:50:24.593Z",
+      "id": 3
+    },
+    {
+      "ingredients": [
+        "Cacao",
+        "Bread"
+      ],
+      "diet": null,
+      "maxTime": 30,
+      "recipeId": 9,
+      "createdAt": "2026-11-28T00:50:46.529Z",
+      "id": 4
+    },
+    {
+      "ingredients": [
+        "Chicken",
+        "Rise"
+      ],
+      "diet": null,
+      "maxTime": 30,
+      "recipeId": 10,
+      "createdAt": "2026-11-28T00:51:12.894Z",
+      "id": 5
+    },
+    {
+      "ingredients": [
+        "Strawberry",
+        "Banana"
+      ],
+      "diet": null,
+      "maxTime": 30,
+      "recipeId": 11,
+      "createdAt": "2026-11-28T00:51:45.105Z",
+      "id": 6
     }
   ]
 }

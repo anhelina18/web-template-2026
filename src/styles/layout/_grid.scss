@@ -1,45 +1,29 @@
-@use "sass:map";
-@use "../abstracts" as *;
+@use 'sass:map';
+@use '../abstracts' as *;
 
 @mixin grid-vars($cfg) {
-  --grid-columns: #{map.get($cfg, "columns")};
-  --grid-gutter: #{rem(map.get($cfg, "gutter"))};
-  --grid-margin: #{rem(map.get($cfg, "margin"))};
+  --grid-columns: #{map.get($cfg, 'columns')};
+  --grid-gutter: #{rem(map.get($cfg, 'gutter'))};
+  --grid-margin: #{rem(map.get($cfg, 'margin'))};
 }
 
 // 4 columns / 16 / 16 → 8 / 24 / 32 → 12 / 24 / 40
 :root {
   @each $bp, $cfg in $grid {
-    @if $bp == "sm" {
+    @if $bp == 'sm' {
       @include grid-vars($cfg);
-      --grid-margin: #{rem(12)};
-      @include respond(sm) {
-        @include grid-vars($cfg);
-      }
     } @else {
-      @include respond($bp) {
-        @include grid-vars($cfg);
-      }
+      @include respond($bp) { @include grid-vars($cfg); }
     }
   }
 }
 
 // Generic classes built from the same mixins: .container, .row, .col-sm-4, .col-lg-6 ...
-.container {
-  @include grid-container;
-}
-.row {
-  @include grid-row;
-}
+.container { @include grid-container; }
+.row { @include grid-row; }
 
 @each $bp, $cfg in $grid {
-  @for $i from 1 through map.get($cfg, "columns") {
-    .col-#{$bp}-#{$i} {
-      @include grid-col(
-        (
-          $bp: $i,
-        )
-      );
-    }
+  @for $i from 1 through map.get($cfg, 'columns') {
+    .col-#{$bp}-#{$i} { @include grid-col(($bp: $i)); }
   }
 }

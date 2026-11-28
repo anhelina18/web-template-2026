@@ -1,21 +1,13 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 .hero {
   @include grid-row(space(6));
   align-items: center;
   padding-bottom: space(4);
-  @include respond(lg) {
-    padding-block: space(6) space(4);
-  }
+  @include respond(lg) { padding-block: space(6) space(4); }
 
   &__content {
-    @include grid-col(
-      (
-        sm: 4,
-        md: 8,
-        lg: 7,
-      )
-    );
+    @include grid-col((sm: 4, md: 8, lg: 7));
     display: grid;
     justify-items: start;
     gap: space(3);
@@ -24,58 +16,38 @@
 
   &__eyebrow {
     @include flex(row, center, flex-start, space(1));
-    @include text("small");
-    color: c("accent");
+    @include text('small');
+    color: c('accent');
   }
 
-  &__line {
-    display: block;
-  }
+  &__line { display: block; }
 
   &__text {
-    color: c("text-muted");
-    @include respond(lg) {
-      @include text("caption");
-    }
+    color: c('text-muted');
+    @include respond(lg) { @include text('caption'); }
   }
 
   &__search {
     width: 100%;
     margin-top: space(2);
-    @include respond(md) {
-      max-width: rem(440);
-    }
+    @include respond(md) { max-width: rem(440); }
   }
 
   &__ai-link {
     @include flex(row, center, flex-start, space(1));
-    @include text("small");
+    @include text('small');
     text-decoration: none;
-    &:hover {
-      text-decoration: underline;
-    }
+    &:hover { text-decoration: underline; }
   }
 
   &__featured {
-    @include grid-col(
-      (
-        sm: 4,
-        md: 8,
-        lg: 5,
-      )
-    );
+    @include grid-col((sm: 4, md: 8, lg: 5));
     @include animate(appear, $duration-slow, 120ms);
-    @include respond(md) {
-      max-width: rem(480);
-    }
+    @include respond(md) { max-width: rem(480); }
 
     @include respond-below(md) {
-      .recipe-card__media {
-        aspect-ratio: 5 / 1;
-      }
-      .recipe-card__cta {
-        align-self: stretch;
-      }
+      .recipe-card__media { aspect-ratio: 5 / 1; }
+      .recipe-card__cta { align-self: stretch; }
     }
   }
 }
@@ -85,25 +57,21 @@
 
   // phones: compact horizontal cards like in the mobile mockup
   .recipe-card {
-    @include respond-below(md) {
-      @include card-compact;
-    }
+    @include respond-below(md) { @include card-compact; }
   }
 }
 
 .generator {
-  @include surface("lg");
+  @include surface('lg');
   margin-top: space(10);
   padding: space(5) space(4);
   scroll-margin-top: rem(120);
-  @include respond(lg) {
-    padding: space(8);
-  }
+  @include respond(lg) { padding: space(8); }
 
   &__text {
     margin-top: space(2);
-    @include text("caption");
-    color: c("text-muted");
+    @include text('caption');
+    color: c('text-muted');
   }
 
   &__form {
@@ -119,24 +87,20 @@
 
   &__label {
     margin-bottom: space(1);
-    @include text("label");
+    @include text('label');
   }
 
   &__status {
     @include flex(row, center, flex-start, space(2));
-    @include text("small");
-    color: c("text-muted");
-    .icon {
-      color: c("success");
-    }
+    @include text('small');
+    color: c('text-muted');
+    .icon { color: c('success'); }
   }
 
   &__options {
     display: grid;
     gap: space(4);
-    @include respond(md) {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
+    @include respond(md) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     @include respond(lg) {
       grid-template-columns: 3fr 3fr 4fr;
       align-items: end;
@@ -151,9 +115,7 @@
 
   &__submit {
     width: 100%;
-    @include respond(md) {
-      grid-column: 1 / -1;
-    }
+    @include respond(md) { grid-column: 1 / -1; }
     @include respond(lg) {
       grid-column: auto;
       align-self: stretch;
@@ -166,33 +128,25 @@
   margin-top: space(10);
 
   &__list {
-    @include grid(
-      (
-        sm: 2,
-        md: 4,
-      ),
-      space(4)
-    );
-    @include respond(lg) {
-      gap: space(6);
-    }
+    @include grid((sm: 2, md: 4), space(4));
+    @include respond(lg) { gap: space(6); }
   }
 }
 
 .category-tile {
-  @include surface("lg");
+  @include surface('lg');
   @include hover-lift;
   display: grid;
   gap: space(3);
   padding: space(1) space(1) space(4);
-  color: c("text");
+  color: c('text');
   text-align: center;
   text-decoration: none;
 
   &__media {
     display: block;
     overflow: hidden;
-    border-radius: radius("md");
+    border-radius: radius('md');
     aspect-ratio: 2 / 1;
   }
 
@@ -203,46 +157,30 @@
     transition: transform $duration-slow $ease;
   }
 
-  &:hover &__img {
-    transform: scale(1.05);
-  }
+  &:hover &__img { transform: scale(1.05); }
 
-  &__label {
-    @include text("h4");
-  }
+  &__label { @include text('h4'); }
 
-  &:hover {
-    color: c("accent");
-  }
+  &:hover { color: c('accent'); }
 }
 
 .how {
   margin-top: space(10);
 
   &__list {
-    @include grid(
-      (
-        sm: 1,
-        md: 3,
-      ),
-      space(4)
-    );
+    @include grid((sm: 1, md: 3), space(4));
     counter-reset: step;
-    @include respond(lg) {
-      gap: space(6);
-    }
+    @include respond(lg) { gap: space(6); }
   }
 
   &__step {
-    @include surface("lg");
+    @include surface('lg');
     display: grid;
     align-content: start;
     gap: space(2);
     padding: space(4);
     counter-increment: step;
-    @include respond(lg) {
-      padding: space(6) space(4);
-    }
+    @include respond(lg) { padding: space(6) space(4); }
 
     &::before {
       content: counter(step, decimal-leading-zero);
@@ -250,16 +188,14 @@
       font-size: rem(24);
       font-weight: 600;
       line-height: 1;
-      color: c("accent");
+      color: c('accent');
     }
   }
 
-  &__step-title {
-    @include text("h4");
-  }
+  &__step-title { @include text('h4'); }
 
   &__step-text {
-    @include text("caption");
-    color: c("text-muted");
+    @include text('caption');
+    color: c('text-muted');
   }
 }

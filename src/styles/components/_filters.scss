@@ -1,12 +1,12 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 .filters {
-  @include surface("lg");
+  @include surface('lg');
   padding: space(4);
 
   &__title {
     margin-bottom: space(4);
-    @include text("h4");
+    @include text('h4');
   }
 
   &__form {
@@ -21,7 +21,7 @@
 
   &__legend {
     margin-bottom: space(2);
-    @include text("h4");
+    @include text('h4');
   }
 
   &__options {
@@ -34,9 +34,7 @@
     gap: space(2);
   }
 
-  &__reset {
-    width: 100%;
-  }
+  &__reset { width: 100%; }
 }
 
 // Category list item (desktop list, chips on phones)
@@ -45,34 +43,26 @@
   display: block;
   cursor: pointer;
 
-  &__input {
-    @include visually-hidden;
-  }
+  &__input { @include visually-hidden; }
 
   &__label {
     display: block;
     padding: space(2) space(3);
-    border-radius: radius("xs");
-    @include text("caption");
-    color: c("text-muted");
-    transition:
-      background-color $duration-fast $ease,
-      color $duration-fast $ease;
+    border-radius: radius('xs');
+    @include text('caption');
+    color: c('text-muted');
+    transition: background-color $duration-fast $ease, color $duration-fast $ease;
   }
 
-  &:hover &__label {
-    color: c("text");
-  }
+  &:hover &__label { color: c('text'); }
 
   &__input:checked + &__label {
-    background-color: c("accent-soft");
-    color: c("accent");
+    background-color: c('accent-soft');
+    color: c('accent');
     font-weight: 500;
   }
 
-  &__input:focus-visible + &__label {
-    @include focus-ring;
-  }
+  &__input:focus-visible + &__label { @include focus-ring; }
 }
 
 // Checkbox with label (diet filters, ingredients)
@@ -86,18 +76,16 @@
     width: rem(16);
     height: rem(16);
     margin: 0;
-    accent-color: c("accent");
+    accent-color: c('accent');
   }
 
   &__label {
-    @include text("caption");
-    color: c("text-muted");
+    @include text('caption');
+    color: c('text-muted');
     transition: color $duration-fast $ease;
   }
 
-  &__input:checked + &__label {
-    color: c("text");
-  }
+  &__input:checked + &__label { color: c('text'); }
 }
 
 // Radio as a pill button (cooking time, chips)
@@ -106,35 +94,27 @@
   display: block;
   cursor: pointer;
 
-  &__input {
-    @include visually-hidden;
-  }
+  &__input { @include visually-hidden; }
 
   &__label {
     @include flex(row, center, center);
     min-height: rem(36);
     padding: 0 space(3);
-    border: 1px solid c("accent");
-    border-radius: radius("sm");
-    background-color: c("surface-alt");
-    @include text("caption");
-    color: c("text");
+    border: 1px solid c('accent');
+    border-radius: radius('sm');
+    background-color: c('surface-alt');
+    @include text('caption');
+    color: c('text');
     white-space: nowrap;
-    transition:
-      background-color $duration-fast $ease,
-      color $duration-fast $ease;
+    transition: background-color $duration-fast $ease, color $duration-fast $ease;
   }
 
-  &:hover &__label {
-    border-color: c("accent-hover");
-  }
+  &:hover &__label { border-color: c('accent-hover'); }
 
   &__input:checked + &__label {
-    background-color: c("accent");
-    color: c("on-accent");
+    background-color: c('accent');
+    color: c('on-accent');
   }
 
-  &__input:focus-visible + &__label {
-    @include focus-ring;
-  }
+  &__input:focus-visible + &__label { @include focus-ring; }
 }

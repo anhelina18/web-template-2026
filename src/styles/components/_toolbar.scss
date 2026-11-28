@@ -1,4 +1,4 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 // Favorites toolbar: search + category + sort (desktop), search + filter button + chips (phones)
 .toolbar {
@@ -11,21 +11,15 @@
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
 
-  &__search {
-    position: relative;
-  }
+  &__search { position: relative; }
 
   &__filters {
     display: none;
     width: rem(48);
     height: rem(48);
-    .js & {
-      display: inline-flex;
-    }
+    .js & { display: inline-flex; }
     @include respond(lg) {
-      .js & {
-        display: none;
-      }
+      .js & { display: none; }
     }
   }
 
@@ -35,25 +29,16 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: space(3);
 
-    .js & {
-      display: none;
-    }
-    &.is-open {
-      display: grid;
-      @include animate(slide, $duration);
-    }
+    .js & { display: none; }
+    &.is-open { display: grid; @include animate(slide, $duration); }
 
     @include respond(lg) {
       grid-column: auto;
-      .js & {
-        display: grid;
-      }
+      .js & { display: grid; }
     }
   }
 
-  &__select {
-    min-height: rem(48);
-  }
+  &__select { min-height: rem(48); }
 
   &__chips {
     display: flex;
@@ -62,15 +47,9 @@
     overflow-x: auto;
     scrollbar-width: none;
 
-    .pill__label {
-      @include chip-label;
-    }
-    .pill__input:checked + .pill__label {
-      @include chip-label-active;
-    }
+    .pill__label { @include chip-label; }
+    .pill__input:checked + .pill__label { @include chip-label-active; }
 
-    @include respond(lg) {
-      display: none;
-    }
+    @include respond(lg) { display: none; }
   }
 }

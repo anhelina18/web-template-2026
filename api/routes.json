@@ -1,4 +1,5 @@
 {
+  "/topic10/*": "/t10_$1",
   "/test/items": "/test_items",
   "/topic1/assets": "/t1_assets",
   "/topic1/assets/:id": "/t1_assets/:id",
@@ -53,11 +54,5 @@
   "/topic9/jobs/:id": "/t9_jobs/:id",
   "/topic9/companies": "/t9_companies",
   "/topic9/applications": "/t9_applications",
-  "/topic9/jobs/:id/applications": "/t9_applications?jobId=:id",
-  "/topic10/recipes": "/t10_recipes",
-  "/topic10/recipes/:id": "/t10_recipes/:id",
-  "/topic10/ingredients": "/t10_ingredients",
-  "/topic10/tags": "/t10_tags",
-  "/topic10/favorites": "/t10_favorites",
-  "/topic10/tags/:id/recipes": "/t10_recipes?tagIds_like=:id"
+  "/topic9/jobs/:id/applications": "/t9_applications?jobId=:id"
 }

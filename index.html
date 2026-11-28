@@ -105,7 +105,7 @@
       <ul class="categories__list anim-stagger">
         <% categories.forEach((category) => { %>
         <li class="categories__item">
-          <a class="category-tile" href="./recipes.html?category=<%= category.id %>">
+          <a class="category-tile" href="./recipes.html#/list?category=<%= category.id %>">
             <%- include('./src/views/partials/picture.ejs', {
               name: category.image,
               alt: '',

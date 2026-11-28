@@ -1,10 +1,8 @@
-@use "../abstracts" as *;
+@use '../abstracts' as *;
 
 *,
 *::before,
-*::after {
-  box-sizing: border-box;
-}
+*::after { box-sizing: border-box; }
 
 html {
   text-size-adjust: 100%;
@@ -13,57 +11,27 @@ html {
 
 body {
   margin: 0;
-  background-color: c("surface");
+  background-color: c('surface');
   // soft pink glows from the mockups
   background-image:
-    radial-gradient(
-      40rem 30rem at 0% 0%,
-      tint("accent-soft", 75%),
-      transparent 70%
-    ),
-    radial-gradient(
-      36rem 28rem at 100% 40%,
-      tint("accent-soft", 60%),
-      transparent 70%
-    ),
-    radial-gradient(
-      40rem 30rem at 15% 100%,
-      tint("accent-soft", 55%),
-      transparent 70%
-    );
+    radial-gradient(40rem 30rem at 0% 0%, tint('accent-soft', 75%), transparent 70%),
+    radial-gradient(36rem 28rem at 100% 40%, tint('accent-soft', 60%), transparent 70%),
+    radial-gradient(40rem 30rem at 15% 100%, tint('accent-soft', 55%), transparent 70%);
   background-repeat: no-repeat;
   background-attachment: fixed;
-  color: c("text");
-  @include text("body");
+  color: c('text');
+  @include text('body');
   -webkit-font-smoothing: antialiased;
 }
 
-img,
-picture {
-  display: block;
-  max-width: 100%;
-  height: auto;
-}
+img, picture { display: block; max-width: 100%; height: auto; }
 
-input,
-button,
-textarea,
-select {
+input, button, textarea, select {
   font: inherit;
   color: inherit;
 }
 
-h1,
-h2,
-h3,
-h4,
-p,
-figure,
-blockquote,
-dl,
-dd {
-  margin: 0;
-}
+h1, h2, h3, h4, p, figure, blockquote, dl, dd { margin: 0; }
 
 :where(ul[class], ol[class]) {
   margin: 0;
@@ -78,10 +46,6 @@ fieldset {
   border: 0;
 }
 
-legend {
-  padding: 0;
-}
+legend { padding: 0; }
 
-[hidden] {
-  display: none !important;
-}
+[hidden] { display: none !important; }

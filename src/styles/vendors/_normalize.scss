@@ -1,35 +1,10 @@
 // Minimal normalize: cross-browser fixes for form controls and inline elements.
-main {
-  display: block;
-}
-b,
-strong {
-  font-weight: bolder;
-}
-abbr[title] {
-  text-decoration: underline dotted;
-}
-button,
-input {
-  overflow: visible;
-}
-button,
-select {
-  text-transform: none;
-}
-button,
-[type="button"],
-[type="reset"],
-[type="submit"] {
-  appearance: button;
-}
-[type="search"] {
-  appearance: textfield;
-  outline-offset: -2px;
-}
-[type="search"]::-webkit-search-decoration {
-  appearance: none;
-}
-textarea {
-  overflow: auto;
-}
+main { display: block; }
+b, strong { font-weight: bolder; }
+abbr[title] { text-decoration: underline dotted; }
+button, input { overflow: visible; }
+button, select { text-transform: none; }
+button, [type='button'], [type='reset'], [type='submit'] { appearance: button; }
+[type='search'] { appearance: textfield; outline-offset: -2px; }
+[type='search']::-webkit-search-decoration { appearance: none; }
+textarea { overflow: auto; }
