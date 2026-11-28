@@ -101,7 +101,7 @@
           </select>
         </div>
 
-        <ul class="catalog__list card-list card-list--2">
+        <ul class="catalog__list card-list card-list--2 anim-stagger">
           <% recipes.forEach((recipe) => { %>
           <li class="card-list__item"><%- include('./src/views/partials/recipe-card.ejs', { recipe, variant: 'horizontal' }) %></li>
           <% }) %>

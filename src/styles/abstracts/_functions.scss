@@ -1,6 +1,48 @@
-// _functions.scss
+@use "sass:map";
 @use "sass:math";
+@use "variables" as *;
 
+/// px → rem: rem(24) = 1.5rem
 @function rem($px, $base: 16) {
+  @if not math.is-unitless($px) {
+    $px: math.div($px, $px * 0 + 1);
+  }
   @return math.div($px, $base) * 1rem;
+}
+
+/// 4px spacing step: space(4) = 1rem (16px)
+@function space($step) {
+  @return rem($step * 4);
+}
+
+/// Color token → CSS custom property: c('accent') = var(--color-accent)
+@function c($name) {
+  @if not map.has-key($colors, $name) {
+    @error 'Unknown color "#{$name}"';
+  }
+  @return var(--color-#{$name});
+}
+
+/// Transparent version of a token via color-mix: tint('accent', 20%)
+@function tint($name, $amount) {
+  @return color-mix(in srgb, #{c($name)} #{$amount}, transparent);
+}
+
+@function bp($name) {
+  @if not map.has-key($breakpoints, $name) {
+    @error 'Unknown breakpoint "#{$name}"';
+  }
+  @return map.get($breakpoints, $name);
+}
+
+@function radius($name) {
+  @return map.get($radii, $name);
+}
+
+@function shadow($name) {
+  @return map.get($shadows, $name);
+}
+
+@function z($name) {
+  @return map.get($z-layers, $name);
 }

@@ -1,23 +1,265 @@
-// _home.scss
-@use "../abstracts/mixins" as *;
+@use "../abstracts" as *;
 
-.home {
-  @include container();
-  padding-block: 24px;
+.hero {
+  @include grid-row(space(6));
+  align-items: center;
+  padding-bottom: space(4);
+  @include respond(lg) {
+    padding-block: space(6) space(4);
+  }
 
-  &__title { margin-bottom: 16px; }
-  &__grid {
+  &__content {
+    @include grid-col(
+      (
+        sm: 4,
+        md: 8,
+        lg: 7,
+      )
+    );
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 12px;
-    @include respond(md) { grid-template-columns: repeat(2, 1fr); }
-    @include respond(lg) { grid-template-columns: repeat(3, 1fr); }
+    justify-items: start;
+    gap: space(3);
+    @include animate(slide);
+  }
+
+  &__eyebrow {
+    @include flex(row, center, flex-start, space(1));
+    @include text("small");
+    color: c("accent");
+  }
+
+  &__line {
+    display: block;
+  }
+
+  &__text {
+    color: c("text-muted");
+    @include respond(lg) {
+      @include text("caption");
+    }
+  }
+
+  &__search {
+    width: 100%;
+    margin-top: space(2);
+    @include respond(md) {
+      max-width: rem(440);
+    }
+  }
+
+  &__ai-link {
+    @include flex(row, center, flex-start, space(1));
+    @include text("small");
+    text-decoration: none;
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &__featured {
+    @include grid-col(
+      (
+        sm: 4,
+        md: 8,
+        lg: 5,
+      )
+    );
+    @include animate(appear, $duration-slow, 120ms);
+    @include respond(md) {
+      max-width: rem(480);
+    }
+
+    @include respond-below(md) {
+      .recipe-card__media {
+        aspect-ratio: 5 / 1;
+      }
+      .recipe-card__cta {
+        align-self: stretch;
+      }
+    }
   }
 }
 
-.card {
-  padding: 16px;
-  border: 1px solid rgba(255,255,255,.08);
-  border-radius: 8px;
-  background: rgba(255,255,255,.02);
+.recent {
+  margin-top: space(10);
+
+  // phones: compact horizontal cards like in the mobile mockup
+  .recipe-card {
+    @include respond-below(md) {
+      @include card-compact;
+    }
+  }
+}
+
+.generator {
+  @include surface("lg");
+  margin-top: space(10);
+  padding: space(5) space(4);
+  scroll-margin-top: rem(120);
+  @include respond(lg) {
+    padding: space(8);
+  }
+
+  &__text {
+    margin-top: space(2);
+    @include text("caption");
+    color: c("text-muted");
+  }
+
+  &__form {
+    display: grid;
+    gap: space(4);
+    margin-top: space(5);
+  }
+
+  &__ingredients {
+    display: grid;
+    gap: space(3);
+  }
+
+  &__label {
+    margin-bottom: space(1);
+    @include text("label");
+  }
+
+  &__status {
+    @include flex(row, center, flex-start, space(2));
+    @include text("small");
+    color: c("text-muted");
+    .icon {
+      color: c("success");
+    }
+  }
+
+  &__options {
+    display: grid;
+    gap: space(4);
+    @include respond(md) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    @include respond(lg) {
+      grid-template-columns: 3fr 3fr 4fr;
+      align-items: end;
+      max-width: rem(940);
+    }
+  }
+
+  &__field {
+    display: grid;
+    gap: space(1);
+  }
+
+  &__submit {
+    width: 100%;
+    @include respond(md) {
+      grid-column: 1 / -1;
+    }
+    @include respond(lg) {
+      grid-column: auto;
+      align-self: stretch;
+      min-height: rem(72);
+    }
+  }
+}
+
+.categories {
+  margin-top: space(10);
+
+  &__list {
+    @include grid(
+      (
+        sm: 2,
+        md: 4,
+      ),
+      space(4)
+    );
+    @include respond(lg) {
+      gap: space(6);
+    }
+  }
+}
+
+.category-tile {
+  @include surface("lg");
+  @include hover-lift;
+  display: grid;
+  gap: space(3);
+  padding: space(1) space(1) space(4);
+  color: c("text");
+  text-align: center;
+  text-decoration: none;
+
+  &__media {
+    display: block;
+    overflow: hidden;
+    border-radius: radius("md");
+    aspect-ratio: 2 / 1;
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform $duration-slow $ease;
+  }
+
+  &:hover &__img {
+    transform: scale(1.05);
+  }
+
+  &__label {
+    @include text("h4");
+  }
+
+  &:hover {
+    color: c("accent");
+  }
+}
+
+.how {
+  margin-top: space(10);
+
+  &__list {
+    @include grid(
+      (
+        sm: 1,
+        md: 3,
+      ),
+      space(4)
+    );
+    counter-reset: step;
+    @include respond(lg) {
+      gap: space(6);
+    }
+  }
+
+  &__step {
+    @include surface("lg");
+    display: grid;
+    align-content: start;
+    gap: space(2);
+    padding: space(4);
+    counter-increment: step;
+    @include respond(lg) {
+      padding: space(6) space(4);
+    }
+
+    &::before {
+      content: counter(step, decimal-leading-zero);
+      font-family: $font-heading;
+      font-size: rem(24);
+      font-weight: 600;
+      line-height: 1;
+      color: c("accent");
+    }
+  }
+
+  &__step-title {
+    @include text("h4");
+  }
+
+  &__step-text {
+    @include text("caption");
+    color: c("text-muted");
+  }
 }

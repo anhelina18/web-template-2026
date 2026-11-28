@@ -1,0 +1,86 @@
+@use "../abstracts" as *;
+
+.catalog {
+  &__layout {
+    display: grid;
+    grid-template-areas: "search" "filters" "results";
+    gap: space(4);
+
+    @include respond(lg) {
+      grid-template-areas:
+        "filters search"
+        "filters results";
+      grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+      grid-template-rows: auto 1fr;
+      column-gap: var(--grid-gutter);
+      row-gap: space(4);
+      align-items: start;
+    }
+  }
+
+  &__search {
+    grid-area: search;
+  }
+  &__filters {
+    grid-area: filters;
+  }
+  &__results {
+    grid-area: results;
+  }
+
+  &__toolbar {
+    @include flex(row, center, space-between, space(3), wrap);
+    margin-bottom: space(4);
+  }
+
+  &__count {
+    @include text("caption");
+    color: c("text-muted");
+  }
+}
+
+// phones and tablets: category chips + filters behind the filter button
+@include respond-below(lg) {
+  .filters {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+
+    &__title,
+    &__group--category &__legend {
+      @include visually-hidden;
+    }
+
+    &__options {
+      display: flex;
+      gap: space(2);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .filter-option__label {
+      @include chip-label;
+    }
+    .filter-option__input:checked + .filter-option__label {
+      @include chip-label-active;
+    }
+
+    .js & &__group--extra,
+    .js & &__reset {
+      display: none;
+    }
+
+    &.is-open {
+      @include surface("lg");
+      padding: space(4);
+      @include animate(slide, $duration);
+    }
+
+    &.is-open &__group--extra {
+      display: grid;
+    }
+    &.is-open &__reset {
+      display: inline-flex;
+    }
+  }
+}

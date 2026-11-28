@@ -1,0 +1,9 @@
+@use "../abstracts" as *;
+
+// Sass color map → CSS custom properties (used through c() and tint()).
+:root {
+  color-scheme: light;
+  @each $name, $value in $colors {
+    --color-#{$name}: #{$value};
+  }
+}

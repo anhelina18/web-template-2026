@@ -1,0 +1,25 @@
+@use "../abstracts" as *;
+
+.logo {
+  @include flex(row, center, flex-start, space(2));
+  font-family: $font-heading;
+  font-size: rem(22);
+  font-weight: 700;
+  color: c("text");
+  text-decoration: none;
+  @include respond(lg) {
+    font-size: rem(20);
+  }
+
+  &__icon {
+    color: c("accent");
+    transition: transform $duration $ease;
+  }
+
+  &:hover {
+    color: c("text");
+    .logo__icon {
+      transform: rotate(-10deg);
+    }
+  }
+}

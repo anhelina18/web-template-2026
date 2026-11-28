@@ -1,0 +1,70 @@
+@use "../abstracts" as *;
+
+.button {
+  @include button-base;
+
+  &--primary {
+    @include button-variant("accent", "on-accent", "accent-hover");
+  }
+
+  &--outline {
+    border-color: c("accent");
+    background-color: c("surface-alt");
+    color: c("accent");
+    &:hover {
+      border-color: c("accent-hover");
+      background-color: c("accent-soft");
+      color: c("accent-hover");
+    }
+  }
+
+  &--small {
+    min-height: rem(36);
+    padding: 0 space(3);
+    @include text("caption");
+  }
+
+  &--large {
+    min-height: rem(56);
+    padding: 0 space(8);
+  }
+}
+
+.icon-button {
+  @include icon-button;
+  background-color: c("accent-soft");
+  color: c("text");
+  &:hover {
+    color: c("accent");
+  }
+
+  &--outline {
+    border-color: c("border");
+    background-color: c("surface-alt");
+    &:hover {
+      border-color: c("accent");
+    }
+  }
+}
+
+.favorite-button {
+  @include icon-button;
+  width: rem(36);
+  height: rem(36);
+  border-radius: 50%;
+  color: c("accent");
+
+  .icon {
+    fill: none;
+    transition: transform $duration-fast $ease;
+  }
+  &[aria-pressed="true"] .icon {
+    fill: currentColor;
+  }
+  &:hover {
+    background-color: c("accent-soft");
+  }
+  &:active .icon {
+    transform: scale(0.85);
+  }
+}

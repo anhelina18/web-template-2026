@@ -42,7 +42,7 @@
 
     <section class="recent" aria-labelledby="recent-title">
       <h2 class="section-title" id="recent-title" data-i18n="home.recentTitle">Recently searched</h2>
-      <ul class="recent__list card-list card-list--3">
+      <ul class="recent__list card-list card-list--3 anim-stagger">
         <% recentIds.map(byId).forEach((recipe) => { %>
         <li class="card-list__item"><%- include('./src/views/partials/recipe-card.ejs', { recipe, idPrefix: 'recent' }) %></li>
         <% }) %>
@@ -102,7 +102,7 @@
 
     <section class="categories" aria-labelledby="categories-title">
       <h2 class="section-title" id="categories-title" data-i18n="home.categoriesTitle">Browse by category</h2>
-      <ul class="categories__list">
+      <ul class="categories__list anim-stagger">
         <% categories.forEach((category) => { %>
         <li class="categories__item">
           <a class="category-tile" href="./recipes.html?category=<%= category.id %>">
@@ -124,7 +124,7 @@
 
     <section class="how" aria-labelledby="how-title">
       <h2 class="section-title" id="how-title" data-i18n="home.howTitle">How it works</h2>
-      <ol class="how__list">
+      <ol class="how__list anim-stagger">
         <li class="how__step">
           <h3 class="how__step-title" data-i18n="home.step1Title">Add your ingredients</h3>
           <p class="how__step-text" data-i18n="home.step1Text">Tell us what you have in your kitchen.</p>

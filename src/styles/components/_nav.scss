@@ -1,0 +1,43 @@
+@use "../abstracts" as *;
+
+.nav {
+  @include respond(md) {
+    align-items: center;
+    gap: space(6);
+  }
+
+  &__list {
+    @include flex(column, stretch, flex-start, space(1));
+    padding-block: space(2);
+    @include respond(md) {
+      flex-direction: row;
+      align-items: center;
+      gap: space(6);
+      margin-left: auto;
+      padding-block: 0;
+    }
+    @include respond(lg) {
+      margin-right: rem(184);
+    }
+  }
+
+  &__link {
+    display: block;
+    padding: space(2) 0;
+    @include text("caption");
+    color: c("text");
+    text-decoration: none;
+
+    &:hover,
+    &--active {
+      color: c("accent");
+    }
+  }
+
+  &__cta {
+    width: 100%;
+    @include respond(md) {
+      width: auto;
+    }
+  }
+}

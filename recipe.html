@@ -107,7 +107,7 @@
 
         <section class="recipe__panel instructions" aria-labelledby="instructions-title">
           <h2 class="instructions__title" id="instructions-title" data-i18n="recipe.instructions">Instructions</h2>
-          <ol class="instructions__list">
+          <ol class="instructions__list anim-stagger">
             <% r.steps.forEach((step) => { %>
             <li class="instructions__step" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep">
               <h3 class="instructions__step-title" itemprop="name"><%= step.title %></h3>
@@ -126,7 +126,7 @@
 
     <section class="similar" aria-labelledby="similar-title">
       <h2 class="section-title" id="similar-title" data-i18n="recipe.similar">You might also like</h2>
-      <ul class="similar__list card-list card-list--2">
+      <ul class="similar__list card-list card-list--2 anim-stagger">
         <% recipes.filter((item) => r.similar.includes(item.id)).forEach((recipe) => { %>
         <li class="card-list__item"><%- include('./src/views/partials/recipe-card.ejs', { recipe, variant: 'horizontal', idPrefix: 'similar' }) %></li>
         <% }) %>

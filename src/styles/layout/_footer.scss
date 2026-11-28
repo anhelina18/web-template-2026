@@ -1,4 +1,59 @@
-// _footer.scss
-@use "../abstracts/mixins" as *;
+@use "../abstracts" as *;
 
-.u-footer { @include container(); padding: 24px 0; border-top: 1px solid rgba(255,255,255,.1); margin-top: 40px; }
+.footer {
+  @include container;
+  margin-top: space(10);
+  padding-bottom: space(6);
+
+  &__bar {
+    @include surface("lg");
+    display: grid;
+    gap: space(4);
+    padding: space(4);
+
+    @include respond(md) {
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      padding: space(4) space(6);
+    }
+  }
+
+  &__copy {
+    margin-top: space(1);
+    color: c("text-muted");
+  }
+
+  &__list {
+    @include flex(row, center, flex-start, space(6), wrap);
+    @include respond(md) {
+      justify-content: center;
+    }
+  }
+
+  &__link {
+    @include text("caption");
+    color: c("text");
+    text-decoration: none;
+
+    &:hover,
+    &--active {
+      color: c("accent");
+    }
+  }
+
+  &__social {
+    @include flex(row, center, flex-start, space(4));
+  }
+
+  &__social-link {
+    display: inline-flex;
+    color: c("text-muted");
+    transition:
+      color $duration-fast $ease,
+      transform $duration-fast $ease;
+    &:hover {
+      color: c("accent");
+      transform: translateY(-2px);
+    }
+  }
+}

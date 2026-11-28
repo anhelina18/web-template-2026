@@ -1,0 +1,49 @@
+@use "../abstracts" as *;
+
+.meta {
+  @include flex(row, center, flex-start, space(1) space(2), wrap);
+  @include text("small");
+  color: c("text-muted");
+
+  &__item {
+    @include flex(row, center, flex-start, space(1));
+    .icon {
+      color: c("text");
+    }
+  }
+
+  &__item + &__item::before {
+    content: "·";
+    margin-right: space(1);
+  }
+
+  &--large {
+    gap: space(2) space(6);
+    @include text("caption");
+    color: c("text");
+
+    .meta__item {
+      gap: space(2);
+    }
+    .meta__item + .meta__item::before {
+      content: none;
+    }
+  }
+}
+
+.tag,
+.badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: space(1) space(2);
+  border-radius: radius("xs");
+  background-color: c("accent-soft");
+  @include text("small");
+  color: c("accent");
+}
+
+.badge {
+  padding: space(1) space(3);
+  border-radius: radius("pill");
+}

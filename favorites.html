@@ -11,7 +11,7 @@
   <% const saved = recipes.filter((item) => favoriteIds.includes(item.id)); %>
 
   <main class="main favorites" id="main">
-    <header class="page-header favorites__header">
+    <header class="page-header favorites__header u-mb-6">
       <span class="favorites__icon">
         <%- include('./src/views/partials/icon.ejs', { name: 'heart', size: 28 }) %>
       </span>
@@ -63,7 +63,7 @@
 
     <section class="favorites__saved" aria-labelledby="saved-title">
       <h2 class="u-sr-only" id="saved-title" data-i18n="favorites.saved">Saved recipes</h2>
-      <ul class="favorites__list card-list card-list--2">
+      <ul class="favorites__list card-list card-list--2 anim-stagger">
         <% saved.forEach((recipe) => { %>
         <li class="card-list__item"><%- include('./src/views/partials/recipe-card.ejs', { recipe, variant: 'horizontal', idPrefix: 'favorite' }) %></li>
         <% }) %>

@@ -1,6 +1,68 @@
-// _header.scss
-@use "../abstracts/mixins" as *;
+@use "../abstracts" as *;
 
-.u-header { border-bottom: 1px solid rgba(255,255,255,.1); }
-.u-nav { @include container(); @include flex-center(16px); justify-content: space-between; padding-block: 12px; }
-.u-menu { @include flex-center(12px); list-style: none; margin: 0; padding: 0; }
+.header {
+  @include container;
+  position: sticky;
+  top: 0;
+  z-index: z("header");
+  padding-top: space(4);
+  @include respond(lg) {
+    padding-top: space(6);
+  }
+
+  &__bar {
+    @include surface("lg");
+    @include flex(row, center, space-between, space(3), wrap);
+    min-height: rem(60);
+    padding: space(2) space(2) space(2) space(4);
+    @include respond(md) {
+      flex-wrap: nowrap;
+      gap: space(6);
+      padding: space(3) space(4) space(3) space(6);
+    }
+    @include respond(lg) {
+      min-height: rem(80);
+    }
+  }
+
+  &__toggle {
+    display: none;
+    .js & {
+      display: inline-flex;
+    }
+
+    &[aria-expanded="true"] {
+      background-color: c("accent");
+      color: c("on-accent");
+    }
+
+    @include respond(md) {
+      .js & {
+        display: none;
+      }
+    }
+  }
+
+  // without JS the menu is always visible; with JS it is a toggle on phones
+  &__nav {
+    flex-basis: 100%;
+    padding-bottom: space(2);
+
+    .js & {
+      display: none;
+    }
+
+    &.nav--open {
+      display: block;
+      @include animate(slide, $duration);
+    }
+
+    @include respond(md) {
+      flex: 1;
+      padding-bottom: 0;
+      .js & {
+        display: flex;
+      }
+    }
+  }
+}

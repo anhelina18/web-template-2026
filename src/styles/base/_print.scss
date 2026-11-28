@@ -1,0 +1,95 @@
+@use "../abstracts" as *;
+
+@media print {
+  @page {
+    margin: 1.5cm;
+  }
+
+  html {
+    font-size: 11pt;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    box-shadow: none !important;
+  }
+
+  .skip-link,
+  .header__toggle,
+  .header__nav,
+  .search-form,
+  .filters,
+  .toolbar,
+  .catalog__toolbar,
+  .pagination,
+  .favorite-button,
+  .recipe-card__cta,
+  .recipe__actions,
+  .servings,
+  .similar,
+  .generator,
+  .footer__nav,
+  .footer__social {
+    display: none !important;
+  }
+
+  .header,
+  .footer {
+    position: static;
+    padding: 0;
+  }
+
+  .header__bar,
+  .footer__bar,
+  .recipe__panel,
+  .recipe-card {
+    background: none;
+    border: 1px solid #ccc;
+  }
+
+  .recipe__hero,
+  .recipe__content {
+    display: block;
+  }
+
+  .recipe__media {
+    max-width: 50%;
+    margin-bottom: 1rem;
+  }
+
+  .facts {
+    display: flex !important;
+  }
+
+  .ingredients .check__input {
+    appearance: none;
+    width: 0.8em;
+    height: 0.8em;
+    border: 1px solid #000;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  .recipe__panel,
+  .recipe-card,
+  .instructions__step {
+    break-inside: avoid;
+  }
+}

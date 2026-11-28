@@ -33,6 +33,10 @@ export default defineConfig({
   base: './',
   server: { port: 5173 },
   plugins: [ejsHtml({ ...data })],
+  css: {
+    preprocessorOptions: { scss: { api: 'modern-compiler' } },
+    devSourcemap: true,
+  },
   build: {
     rollupOptions: {
       input: {

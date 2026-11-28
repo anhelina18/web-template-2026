@@ -21,13 +21,13 @@ export function t(key, lang = 'en') {
 export function applyTranslations(root = document, lang = document.documentElement.lang || 'en') {
   root.querySelectorAll('[data-i18n]').forEach((el) => {
     const value = t(el.dataset.i18n, lang);
-    if (typeof value === 'string') {el.replaceChildren(value);}
+    if (typeof value === 'string') el.replaceChildren(value);
   });
 
   ATTRIBUTES.forEach((attr) => {
     root.querySelectorAll('[data-i18n-' + attr + ']').forEach((el) => {
       const value = t(el.getAttribute('data-i18n-' + attr), lang);
-      if (typeof value === 'string') {el.setAttribute(attr, value);}
+      if (typeof value === 'string') el.setAttribute(attr, value);
     });
   });
 }

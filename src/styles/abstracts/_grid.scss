@@ -1,0 +1,43 @@
+@use "sass:map";
+@use "sass:math";
+@use "variables" as *;
+@use "mixins" as *;
+
+// Custom grid (bonus): container → row → col, gutters via CSS gap.
+// A column of N out of M takes N/M of (row width + gutter) minus one gutter,
+// so columns and gaps always add up to exactly 100%.
+
+@mixin grid-container {
+  @include container;
+}
+
+@mixin grid-row($gutter: var(--grid-gutter)) {
+  --row-gutter: #{$gutter};
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--row-gutter);
+}
+
+@function col-width($span, $columns) {
+  @if $span >= $columns {
+    @return 100%;
+  }
+  $ratio: math.div($span, $columns);
+  $g: var(--row-gutter, var(--grid-gutter));
+  @return calc(#{$ratio} * (100% + #{$g}) - #{$g});
+}
+
+/// @include grid-col((sm: 4, md: 8, lg: 6));
+@mixin grid-col($spans) {
+  min-width: 0;
+  @each $bp, $span in $spans {
+    $width: col-width($span, map.get($grid, $bp, "columns"));
+    @if $bp == "sm" {
+      flex: 0 0 $width;
+    } @else {
+      @include respond($bp) {
+        flex: 0 0 $width;
+      }
+    }
+  }
+}

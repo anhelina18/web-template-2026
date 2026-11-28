@@ -1,0 +1,76 @@
+@use "../abstracts" as *;
+
+// Favorites toolbar: search + category + sort (desktop), search + filter button + chips (phones)
+.toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: space(3);
+  margin-bottom: space(6);
+
+  @include respond(lg) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  &__search {
+    position: relative;
+  }
+
+  &__filters {
+    display: none;
+    width: rem(48);
+    height: rem(48);
+    .js & {
+      display: inline-flex;
+    }
+    @include respond(lg) {
+      .js & {
+        display: none;
+      }
+    }
+  }
+
+  &__selects {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: space(3);
+
+    .js & {
+      display: none;
+    }
+    &.is-open {
+      display: grid;
+      @include animate(slide, $duration);
+    }
+
+    @include respond(lg) {
+      grid-column: auto;
+      .js & {
+        display: grid;
+      }
+    }
+  }
+
+  &__select {
+    min-height: rem(48);
+  }
+
+  &__chips {
+    display: flex;
+    grid-column: 1 / -1;
+    gap: space(2);
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    .pill__label {
+      @include chip-label;
+    }
+    .pill__input:checked + .pill__label {
+      @include chip-label-active;
+    }
+
+    @include respond(lg) {
+      display: none;
+    }
+  }
+}
